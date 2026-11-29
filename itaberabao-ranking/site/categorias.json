@@ -166,8 +166,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 7,
     "Posicao": 128,
-    "Movimento": 10,
-    "Movimento_Texto": "↑ 10"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1200–1299",
@@ -403,9 +403,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 4,
     "Participacoes": 16,
-    "Posicao": 103,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 104,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1500–1599",
@@ -421,8 +421,8 @@
     "Menor_Ranking": 7,
     "Participacoes": 24,
     "Posicao": 131,
-    "Movimento": -2,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1500–1599",
@@ -438,8 +438,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 17,
     "Posicao": 142,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1600–1699",
@@ -461,16 +461,16 @@
   {
     "Categoria": "1600–1699",
     "Nick": "liki",
-    "Pontos": 630,
-    "Desempenho_Medio": 1619.0,
+    "Pontos": 639,
+    "Desempenho_Medio": 1623.0,
     "podio_primeiro": 2,
     "podio_segundo": 2,
-    "podio_terceiro": 8,
+    "podio_terceiro": 9,
     "Rating_Medio": 1687.0,
     "Pontos_por_Torneio": 4.0,
     "Maior_Pontuacao": 19,
     "Menor_Ranking": 1,
-    "Participacoes": 160,
+    "Participacoes": 161,
     "Posicao": 20,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -614,8 +614,8 @@
   {
     "Categoria": "1800–1899",
     "Nick": "fumecador",
-    "Pontos": 1822,
-    "Desempenho_Medio": 1843.0,
+    "Pontos": 1824,
+    "Desempenho_Medio": 1842.0,
     "podio_primeiro": 6,
     "podio_segundo": 11,
     "podio_terceiro": 19,
@@ -623,7 +623,7 @@
     "Pontos_por_Torneio": 7.0,
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
-    "Participacoes": 271,
+    "Participacoes": 272,
     "Posicao": 1,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -733,8 +733,8 @@
   {
     "Categoria": "1900–1999",
     "Nick": "Braziljr1",
-    "Pontos": 832,
-    "Desempenho_Medio": 1860.0,
+    "Pontos": 839,
+    "Desempenho_Medio": 1859.0,
     "podio_primeiro": 7,
     "podio_segundo": 9,
     "podio_terceiro": 7,
@@ -742,7 +742,7 @@
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 27,
     "Menor_Ranking": 1,
-    "Participacoes": 86,
+    "Participacoes": 87,
     "Posicao": 10,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -750,16 +750,16 @@
   {
     "Categoria": "1900–1999",
     "Nick": "capapreta999",
-    "Pontos": 771,
-    "Desempenho_Medio": 2002.0,
-    "podio_primeiro": 13,
+    "Pontos": 787,
+    "Desempenho_Medio": 2005.0,
+    "podio_primeiro": 14,
     "podio_segundo": 10,
     "podio_terceiro": 8,
-    "Rating_Medio": 1954.0,
+    "Rating_Medio": 1955.0,
     "Pontos_por_Torneio": 9.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 86,
+    "Participacoes": 87,
     "Posicao": 12,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -869,8 +869,8 @@
   {
     "Categoria": "2100–2199",
     "Nick": "XadrezDinelly",
-    "Pontos": 792,
-    "Desempenho_Medio": 2016.0,
+    "Pontos": 798,
+    "Desempenho_Medio": 2014.0,
     "podio_primeiro": 11,
     "podio_segundo": 8,
     "podio_terceiro": 12,
@@ -878,7 +878,7 @@
     "Pontos_por_Torneio": 9.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 84,
+    "Participacoes": 85,
     "Posicao": 11,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -947,9 +947,9 @@
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
     "Participacoes": 5,
-    "Posicao": 104,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 105,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "2200–2299",
@@ -1050,8 +1050,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 2,
     "Posicao": 129,
-    "Movimento": 63,
-    "Movimento_Texto": "↑ 63"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "2300–2399",
