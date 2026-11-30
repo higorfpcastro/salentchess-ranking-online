@@ -50094,7 +50094,7 @@
     "tournament_url": "https://lichess.org/tournament/ALMI00ok"
   },
   {
-    "username": "mauroDuartE",
+    "username": "mAuRoDuArtE",
     "rating": 1513,
     "score": 0,
     "performance": null,
@@ -73159,5 +73159,225 @@
     "tournament_name": "1922º SLT JUDIT POLGÁR Arena",
     "startsAt": 1795899900000,
     "tournament_url": "https://lichess.org/tournament/PaMarPln"
+  },
+  {
+    "username": "Tigre_do_Sertao",
+    "rating": 2024,
+    "score": 24,
+    "performance": 2206.0,
+    "rank": 1,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "XadrezDinelly",
+    "rating": 2160,
+    "score": 16,
+    "performance": 2076.0,
+    "rank": 2,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "EspancadordeMoises",
+    "rating": 1978,
+    "score": 15,
+    "performance": 1992.0,
+    "rank": 3,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "carper11",
+    "rating": 1755,
+    "score": 12,
+    "performance": 2013.0,
+    "rank": 4,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "O_Aluno",
+    "rating": 1955,
+    "score": 12,
+    "performance": 1928.0,
+    "rank": 5,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "filhosdavelha",
+    "rating": 2067,
+    "score": 10,
+    "performance": 2087.0,
+    "rank": 6,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "F4bioSo4res",
+    "rating": 1926,
+    "score": 7,
+    "performance": 1860.0,
+    "rank": 7,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "RicardoLLopes",
+    "rating": 1914,
+    "score": 6,
+    "performance": 1690.0,
+    "rank": 8,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "daniel-peraza",
+    "rating": 1573,
+    "score": 6,
+    "performance": 1604.0,
+    "rank": 9,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "Gilbertooliveira78",
+    "rating": 1734,
+    "score": 5,
+    "performance": 1715.0,
+    "rank": 10,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "Thunder2021",
+    "rating": 1947,
+    "score": 4,
+    "performance": 1807.0,
+    "rank": 11,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "Zangao",
+    "rating": 1676,
+    "score": 4,
+    "performance": 1778.0,
+    "rank": 12,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "malonepracinha",
+    "rating": 1824,
+    "score": 4,
+    "performance": 1765.0,
+    "rank": 13,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "VicenTeChes",
+    "rating": 1622,
+    "score": 4,
+    "performance": 1758.0,
+    "rank": 14,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "ECerruti",
+    "rating": 1562,
+    "score": 4,
+    "performance": 1691.0,
+    "rank": 15,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "Fabio_Assuncao",
+    "rating": 1158,
+    "score": 4,
+    "performance": 1620.0,
+    "rank": 16,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "Marquinhosantonio",
+    "rating": 1891,
+    "score": 3,
+    "performance": 1506.0,
+    "rank": 17,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "Evercito",
+    "rating": 1807,
+    "score": 2,
+    "performance": 1816.0,
+    "rank": 18,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "fumecador",
+    "rating": 1817,
+    "score": 2,
+    "performance": 1419.0,
+    "rank": 19,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
+  },
+  {
+    "username": "j_erry",
+    "rating": 1909,
+    "score": 0,
+    "performance": 1201.0,
+    "rank": 20,
+    "tournament_id": "sJTGxAzE",
+    "tournament_name": "1923º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1795986300000,
+    "tournament_url": "https://lichess.org/tournament/sJTGxAzE"
   }
 ]
