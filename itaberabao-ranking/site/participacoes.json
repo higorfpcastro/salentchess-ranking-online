@@ -73533,5 +73533,159 @@
     "tournament_name": "1924º SLT JUDIT POLGÁR Arena",
     "startsAt": 1796072700000,
     "tournament_url": "https://lichess.org/tournament/ICmmVYa9"
+  },
+  {
+    "username": "XadrezDinelly",
+    "rating": 2124,
+    "score": 16,
+    "performance": 2184.0,
+    "rank": 1,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "j_erry",
+    "rating": 1941,
+    "score": 16,
+    "performance": 2016.0,
+    "rank": 2,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "capapreta999",
+    "rating": 2021,
+    "score": 15,
+    "performance": 2092.0,
+    "rank": 3,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "RicardoLLopes",
+    "rating": 1951,
+    "score": 12,
+    "performance": 2140.0,
+    "rank": 4,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "VicenTeChes",
+    "rating": 1605,
+    "score": 8,
+    "performance": 1998.0,
+    "rank": 5,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "fumecador",
+    "rating": 1858,
+    "score": 6,
+    "performance": 1821.0,
+    "rank": 6,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "liki",
+    "rating": 1697,
+    "score": 5,
+    "performance": 1612.0,
+    "rank": 7,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "Leonilson",
+    "rating": 1861,
+    "score": 4,
+    "performance": 1774.0,
+    "rank": 8,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "ELEFANTE19",
+    "rating": 1874,
+    "score": 3,
+    "performance": 1712.0,
+    "rank": 9,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "CapivaradeBoituva",
+    "rating": 1747,
+    "score": 2,
+    "performance": 2214.0,
+    "rank": 10,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "scalzibrunoinstagram",
+    "rating": 1565,
+    "score": 1,
+    "performance": 1608.0,
+    "rank": 11,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "Gilbertooliveira78",
+    "rating": 1694,
+    "score": 1,
+    "performance": 1365.0,
+    "rank": 12,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "Darth_Vader_LMX",
+    "rating": 1785,
+    "score": 0,
+    "performance": 1361.0,
+    "rank": 13,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "carper11",
+    "rating": 1740,
+    "score": 0,
+    "performance": 1356.0,
+    "rank": 14,
+    "tournament_id": "T1NIQ7yy",
+    "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796159100000,
+    "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
   }
 ]
