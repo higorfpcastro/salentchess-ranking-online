@@ -73687,5 +73687,159 @@
     "tournament_name": "1925º SLT JUDIT POLGÁR Arena",
     "startsAt": 1796159100000,
     "tournament_url": "https://lichess.org/tournament/T1NIQ7yy"
+  },
+  {
+    "username": "XadrezDinelly",
+    "rating": 2145,
+    "score": 20,
+    "performance": 2276.0,
+    "rank": 1,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "P3rsa",
+    "rating": 2020,
+    "score": 17,
+    "performance": 2073.0,
+    "rank": 2,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "j_erry",
+    "rating": 1937,
+    "score": 12,
+    "performance": 1947.0,
+    "rank": 3,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "liki",
+    "rating": 1722,
+    "score": 9,
+    "performance": 1809.0,
+    "rank": 4,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "LevyRodrigues",
+    "rating": 1821,
+    "score": 9,
+    "performance": 1792.0,
+    "rank": 5,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "Marquinhosantonio",
+    "rating": 1918,
+    "score": 7,
+    "performance": 1954.0,
+    "rank": 6,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "zeuswilliam",
+    "rating": 1764,
+    "score": 6,
+    "performance": 1954.0,
+    "rank": 7,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "filhosdavelha",
+    "rating": 2052,
+    "score": 4,
+    "performance": 2167.0,
+    "rank": 8,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "fumecador",
+    "rating": 1822,
+    "score": 4,
+    "performance": 1641.0,
+    "rank": 9,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "nelsonlopes",
+    "rating": 1751,
+    "score": 2,
+    "performance": 1825.0,
+    "rank": 10,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "VicenTeChes",
+    "rating": 1607,
+    "score": 2,
+    "performance": 1634.0,
+    "rank": 11,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "GC22_2_0",
+    "rating": 1772,
+    "score": 0,
+    "performance": null,
+    "rank": 12,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "capapreta999",
+    "rating": 1989,
+    "score": 0,
+    "performance": 1477.0,
+    "rank": 13,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
+  },
+  {
+    "username": "Minino_Do_Mate25",
+    "rating": 1578,
+    "score": 0,
+    "performance": 1216.0,
+    "rank": 14,
+    "tournament_id": "46oEzjgG",
+    "tournament_name": "1926º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796245500000,
+    "tournament_url": "https://lichess.org/tournament/46oEzjgG"
   }
 ]
