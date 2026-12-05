@@ -74050,5 +74050,181 @@
     "tournament_name": "1927º SLT JUDIT POLGÁR Arena",
     "startsAt": 1796331900000,
     "tournament_url": "https://lichess.org/tournament/NffnisX4"
+  },
+  {
+    "username": "Vitor_Hugo_moreira",
+    "rating": 1815,
+    "score": 17,
+    "performance": 2123.0,
+    "rank": 1,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "j_erry",
+    "rating": 1924,
+    "score": 17,
+    "performance": 1819.0,
+    "rank": 2,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "rolandobrazil",
+    "rating": 1819,
+    "score": 16,
+    "performance": 1999.0,
+    "rank": 3,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "Causas1",
+    "rating": 1818,
+    "score": 14,
+    "performance": 2030.0,
+    "rank": 4,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "liki",
+    "rating": 1724,
+    "score": 12,
+    "performance": 1729.0,
+    "rank": 5,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "LevyRodrigues",
+    "rating": 1790,
+    "score": 10,
+    "performance": 1684.0,
+    "rank": 6,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "fumecador",
+    "rating": 1828,
+    "score": 8,
+    "performance": 1918.0,
+    "rank": 7,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "Gilbertooliveira78",
+    "rating": 1627,
+    "score": 6,
+    "performance": 1603.0,
+    "rank": 8,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "henriquerosendo",
+    "rating": 1511,
+    "score": 6,
+    "performance": 1570.0,
+    "rank": 9,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "filhosdavelha",
+    "rating": 1988,
+    "score": 5,
+    "performance": 1940.0,
+    "rank": 10,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "VicenTeChes",
+    "rating": 1611,
+    "score": 4,
+    "performance": 1535.0,
+    "rank": 11,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "urieljoabe",
+    "rating": 1836,
+    "score": 2,
+    "performance": 2327.0,
+    "rank": 12,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "Leonilson",
+    "rating": 1851,
+    "score": 2,
+    "performance": 1701.0,
+    "rank": 13,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "campeaodocais",
+    "rating": 1806,
+    "score": 2,
+    "performance": 1456.0,
+    "rank": 14,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "wandoitz",
+    "rating": 1838,
+    "score": 0,
+    "performance": 1302.0,
+    "rank": 15,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
+  },
+  {
+    "username": "aprendizscuto",
+    "rating": 1534,
+    "score": 0,
+    "performance": 1256.0,
+    "rank": 16,
+    "tournament_id": "SPPzl8bj",
+    "tournament_name": "1928º SLT JUDIT POLGÁR Arena",
+    "startsAt": 1796418300000,
+    "tournament_url": "https://lichess.org/tournament/SPPzl8bj"
   }
 ]
