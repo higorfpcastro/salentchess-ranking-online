@@ -13,8 +13,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 78,
     "Posicao": 10,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Stormy-ChessWorld",
@@ -36,7 +36,7 @@
   {
     "vencedores": "j_erry",
     "vitorias": 17,
-    "Pontos": 1549,
+    "Pontos": 1559,
     "Desempenho_Medio": 1862.0,
     "podio_primeiro": 17,
     "podio_segundo": 16,
@@ -45,7 +45,7 @@
     "Pontos_por_Torneio": 8.0,
     "Maior_Pontuacao": 31,
     "Menor_Ranking": 1,
-    "Participacoes": 198,
+    "Participacoes": 199,
     "Posicao": 3,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -53,36 +53,36 @@
   {
     "vencedores": "XadrezDinelly",
     "vitorias": 14,
-    "Pontos": 920,
-    "Desempenho_Medio": 2026.0,
+    "Pontos": 922,
+    "Desempenho_Medio": 2024.0,
     "podio_primeiro": 14,
     "podio_segundo": 10,
     "podio_terceiro": 13,
-    "Rating_Medio": 2112.0,
+    "Rating_Medio": 2113.0,
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 93,
+    "Participacoes": 94,
     "Posicao": 9,
-    "Movimento": 1,
-    "Movimento_Texto": "↑ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "capapreta999",
     "vitorias": 14,
-    "Pontos": 848,
-    "Desempenho_Medio": 2000.0,
+    "Pontos": 862,
+    "Desempenho_Medio": 2001.0,
     "podio_primeiro": 14,
-    "podio_segundo": 12,
+    "podio_segundo": 13,
     "podio_terceiro": 9,
     "Rating_Medio": 1958.0,
     "Pontos_por_Torneio": 9.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 93,
+    "Participacoes": 94,
     "Posicao": 11,
-    "Movimento": 1,
-    "Movimento_Texto": "↑ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Marquinhosantonio",
@@ -104,7 +104,7 @@
   {
     "vencedores": "LevyRodrigues",
     "vitorias": 13,
-    "Pontos": 1713,
+    "Pontos": 1718,
     "Desempenho_Medio": 1783.0,
     "podio_primeiro": 13,
     "podio_segundo": 21,
@@ -113,7 +113,7 @@
     "Pontos_por_Torneio": 8.0,
     "Maior_Pontuacao": 30,
     "Menor_Ranking": 1,
-    "Participacoes": 208,
+    "Participacoes": 209,
     "Posicao": 2,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -155,8 +155,8 @@
   {
     "vencedores": "Entrenador3talentos",
     "vitorias": 10,
-    "Pontos": 359,
-    "Desempenho_Medio": 2167.0,
+    "Pontos": 369,
+    "Desempenho_Medio": 2168.0,
     "podio_primeiro": 10,
     "podio_segundo": 5,
     "podio_terceiro": 3,
@@ -164,24 +164,24 @@
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 29,
     "Menor_Ranking": 1,
-    "Participacoes": 36,
-    "Posicao": 32,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Participacoes": 37,
+    "Posicao": 30,
+    "Movimento": 2,
+    "Movimento_Texto": "↑ 2"
   },
   {
     "vencedores": "Thunder2021",
     "vitorias": 9,
-    "Pontos": 749,
-    "Desempenho_Medio": 1963.0,
+    "Pontos": 756,
+    "Desempenho_Medio": 1960.0,
     "podio_primeiro": 9,
     "podio_segundo": 11,
     "podio_terceiro": 5,
-    "Rating_Medio": 1924.0,
+    "Rating_Medio": 1925.0,
     "Pontos_por_Torneio": 9.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 79,
+    "Participacoes": 80,
     "Posicao": 15,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -206,8 +206,8 @@
   {
     "vencedores": "Braziljr1",
     "vitorias": 7,
-    "Pontos": 839,
-    "Desempenho_Medio": 1859.0,
+    "Pontos": 850,
+    "Desempenho_Medio": 1861.0,
     "podio_primeiro": 7,
     "podio_segundo": 9,
     "podio_terceiro": 7,
@@ -215,10 +215,10 @@
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 27,
     "Menor_Ranking": 1,
-    "Participacoes": 87,
+    "Participacoes": 88,
     "Posicao": 12,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Joao_Moreira52",
@@ -234,8 +234,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 52,
     "Posicao": 24,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "schettert",
@@ -251,13 +251,13 @@
     "Menor_Ranking": 1,
     "Participacoes": 73,
     "Posicao": 25,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "fumecador",
     "vitorias": 6,
-    "Pontos": 1875,
+    "Pontos": 1877,
     "Desempenho_Medio": 1840.0,
     "podio_primeiro": 6,
     "podio_segundo": 11,
@@ -266,7 +266,7 @@
     "Pontos_por_Torneio": 7.0,
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
-    "Participacoes": 280,
+    "Participacoes": 281,
     "Posicao": 1,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -301,9 +301,9 @@
     "Maior_Pontuacao": 21,
     "Menor_Ranking": 1,
     "Participacoes": 40,
-    "Posicao": 28,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 29,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "Tonystar111",
@@ -342,19 +342,19 @@
   {
     "vencedores": "Jeronimo81",
     "vitorias": 5,
-    "Pontos": 477,
-    "Desempenho_Medio": 1788.0,
+    "Pontos": 486,
+    "Desempenho_Medio": 1785.0,
     "podio_primeiro": 5,
     "podio_segundo": 7,
     "podio_terceiro": 6,
-    "Rating_Medio": 1863.0,
+    "Rating_Medio": 1862.0,
     "Pontos_por_Torneio": 8.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 61,
+    "Participacoes": 62,
     "Posicao": 23,
-    "Movimento": 2,
-    "Movimento_Texto": "↑ 2"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Leominduin",
@@ -544,6 +544,23 @@
     "Movimento_Texto": "—"
   },
   {
+    "vencedores": "RicardoLLopes",
+    "vitorias": 3,
+    "Pontos": 219,
+    "Desempenho_Medio": 1773.0,
+    "podio_primeiro": 3,
+    "podio_segundo": 2,
+    "podio_terceiro": 1,
+    "Rating_Medio": 1910.0,
+    "Pontos_por_Torneio": 6.0,
+    "Maior_Pontuacao": 22,
+    "Menor_Ranking": 1,
+    "Participacoes": 36,
+    "Posicao": 45,
+    "Movimento": 3,
+    "Movimento_Texto": "↑ 3"
+  },
+  {
     "vencedores": "imnotcarlsen",
     "vitorias": 3,
     "Pontos": 190,
@@ -580,7 +597,7 @@
   {
     "vencedores": "Gilbertooliveira78",
     "vitorias": 2,
-    "Pontos": 1211,
+    "Pontos": 1215,
     "Desempenho_Medio": 1774.0,
     "podio_primeiro": 2,
     "podio_segundo": 8,
@@ -589,7 +606,7 @@
     "Pontos_por_Torneio": 6.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 209,
+    "Participacoes": 210,
     "Posicao": 4,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -597,7 +614,7 @@
   {
     "vencedores": "VicenTeChes",
     "vitorias": 2,
-    "Pontos": 766,
+    "Pontos": 768,
     "Desempenho_Medio": 1684.0,
     "podio_primeiro": 2,
     "podio_segundo": 0,
@@ -606,7 +623,7 @@
     "Pontos_por_Torneio": 3.0,
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 1,
-    "Participacoes": 246,
+    "Participacoes": 247,
     "Posicao": 14,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -631,8 +648,8 @@
   {
     "vencedores": "liki",
     "vitorias": 2,
-    "Pontos": 683,
-    "Desempenho_Medio": 1621.0,
+    "Pontos": 690,
+    "Desempenho_Medio": 1620.0,
     "podio_primeiro": 2,
     "podio_segundo": 2,
     "podio_terceiro": 9,
@@ -640,7 +657,7 @@
     "Pontos_por_Torneio": 4.0,
     "Maior_Pontuacao": 19,
     "Menor_Ranking": 1,
-    "Participacoes": 169,
+    "Participacoes": 170,
     "Posicao": 19,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -682,8 +699,8 @@
   {
     "vencedores": "Vitor_Hugo_moreira",
     "vitorias": 2,
-    "Pontos": 396,
-    "Desempenho_Medio": 1806.0,
+    "Pontos": 402,
+    "Desempenho_Medio": 1807.0,
     "podio_primeiro": 2,
     "podio_segundo": 3,
     "podio_terceiro": 6,
@@ -691,24 +708,24 @@
     "Pontos_por_Torneio": 6.0,
     "Maior_Pontuacao": 17,
     "Menor_Ranking": 1,
-    "Participacoes": 64,
-    "Posicao": 29,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Participacoes": 65,
+    "Posicao": 28,
+    "Movimento": 1,
+    "Movimento_Texto": "↑ 1"
   },
   {
     "vencedores": "Ambroagem",
     "vitorias": 2,
-    "Pontos": 353,
-    "Desempenho_Medio": 1731.0,
+    "Pontos": 355,
+    "Desempenho_Medio": 1727.0,
     "podio_primeiro": 2,
     "podio_segundo": 1,
     "podio_terceiro": 0,
-    "Rating_Medio": 1714.0,
-    "Pontos_por_Torneio": 5.0,
+    "Rating_Medio": 1713.0,
+    "Pontos_por_Torneio": 4.0,
     "Maior_Pontuacao": 16,
     "Menor_Ranking": 1,
-    "Participacoes": 78,
+    "Participacoes": 79,
     "Posicao": 33,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -743,26 +760,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 44,
-    "Posicao": 47,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
-  },
-  {
-    "vencedores": "RicardoLLopes",
-    "vitorias": 2,
-    "Pontos": 204,
-    "Desempenho_Medio": 1766.0,
-    "podio_primeiro": 2,
-    "podio_segundo": 2,
-    "podio_terceiro": 1,
-    "Rating_Medio": 1911.0,
-    "Pontos_por_Torneio": 6.0,
-    "Maior_Pontuacao": 22,
-    "Menor_Ranking": 1,
-    "Participacoes": 35,
     "Posicao": 48,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "EspancadordeMoises",
@@ -829,8 +829,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 10,
     "Posicao": 84,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Hou_yfan",
@@ -879,9 +879,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 5,
-    "Posicao": 102,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 103,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "monstercofee",
@@ -896,9 +896,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 67,
-    "Posicao": 30,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 31,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "wandoitz",
@@ -913,9 +913,9 @@
     "Maior_Pontuacao": 23,
     "Menor_Ranking": 1,
     "Participacoes": 65,
-    "Posicao": 31,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 32,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "Ricardo_75",
@@ -947,9 +947,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 24,
-    "Posicao": 45,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 46,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "ThiagoLiberato",
@@ -964,9 +964,9 @@
     "Maior_Pontuacao": 21,
     "Menor_Ranking": 1,
     "Participacoes": 27,
-    "Posicao": 46,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 47,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "malonepracinha",
@@ -1054,6 +1054,23 @@
     "Movimento_Texto": "—"
   },
   {
+    "vencedores": "HELIMELGAA",
+    "vitorias": 1,
+    "Pontos": 102,
+    "Desempenho_Medio": 1703.0,
+    "podio_primeiro": 1,
+    "podio_segundo": 2,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1811.0,
+    "Pontos_por_Torneio": 4.0,
+    "Maior_Pontuacao": 24,
+    "Menor_Ranking": 1,
+    "Participacoes": 27,
+    "Posicao": 73,
+    "Movimento": 2,
+    "Movimento_Texto": "↑ 2"
+  },
+  {
     "vencedores": "O_Aluno",
     "vitorias": 1,
     "Pontos": 100,
@@ -1066,26 +1083,26 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 12,
-    "Posicao": 73,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 74,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
-    "vencedores": "HELIMELGAA",
+    "vencedores": "Ashletth",
     "vitorias": 1,
-    "Pontos": 94,
-    "Desempenho_Medio": 1694.0,
+    "Pontos": 98,
+    "Desempenho_Medio": 1816.0,
     "podio_primeiro": 1,
-    "podio_segundo": 2,
-    "podio_terceiro": 0,
-    "Rating_Medio": 1810.0,
-    "Pontos_por_Torneio": 4.0,
-    "Maior_Pontuacao": 24,
+    "podio_segundo": 0,
+    "podio_terceiro": 2,
+    "Rating_Medio": 1800.0,
+    "Pontos_por_Torneio": 5.0,
+    "Maior_Pontuacao": 18,
     "Menor_Ranking": 1,
-    "Participacoes": 26,
+    "Participacoes": 18,
     "Posicao": 75,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Movimento": 7,
+    "Movimento_Texto": "↑ 7"
   },
   {
     "vencedores": "HigorFPCastro",
@@ -1100,7 +1117,7 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 31,
-    "Posicao": 80,
+    "Posicao": 81,
     "Movimento": -1,
     "Movimento_Texto": "↓ 1"
   },
@@ -1117,23 +1134,6 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 8,
-    "Posicao": 81,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
-  },
-  {
-    "vencedores": "Ashletth",
-    "vitorias": 1,
-    "Pontos": 85,
-    "Desempenho_Medio": 1810.0,
-    "podio_primeiro": 1,
-    "podio_segundo": 0,
-    "podio_terceiro": 1,
-    "Rating_Medio": 1799.0,
-    "Pontos_por_Torneio": 5.0,
-    "Maior_Pontuacao": 18,
-    "Menor_Ranking": 1,
-    "Participacoes": 17,
     "Posicao": 82,
     "Movimento": -1,
     "Movimento_Texto": "↓ 1"
@@ -1152,8 +1152,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 7,
     "Posicao": 83,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "GESSE_GMZ",
@@ -1236,9 +1236,9 @@
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
     "Participacoes": 5,
-    "Posicao": 106,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 107,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "Maluco_do_natal",
@@ -1253,9 +1253,9 @@
     "Maior_Pontuacao": 13,
     "Menor_Ranking": 1,
     "Participacoes": 8,
-    "Posicao": 107,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 108,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "NBmacovi",
@@ -1271,8 +1271,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 3,
     "Posicao": 113,
-    "Movimento": -2,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "vencedores": "Peixinho38",
@@ -1411,6 +1411,23 @@
     "Movimento_Texto": "—"
   },
   {
+    "vencedores": "UNCHIA",
+    "vitorias": 1,
+    "Pontos": 24,
+    "Desempenho_Medio": 1894.0,
+    "podio_primeiro": 1,
+    "podio_segundo": 0,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1932.0,
+    "Pontos_por_Torneio": 6.0,
+    "Maior_Pontuacao": 20,
+    "Menor_Ranking": 1,
+    "Participacoes": 4,
+    "Posicao": 146,
+    "Movimento": 4,
+    "Movimento_Texto": "↑ 4"
+  },
+  {
     "vencedores": "LEOBENGO",
     "vitorias": 1,
     "Pontos": 22,
@@ -1423,26 +1440,9 @@
     "Maior_Pontuacao": 16,
     "Menor_Ranking": 1,
     "Participacoes": 3,
-    "Posicao": 149,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
-  },
-  {
-    "vencedores": "UNCHIA",
-    "vitorias": 1,
-    "Pontos": 22,
-    "Desempenho_Medio": 1925.0,
-    "podio_primeiro": 1,
-    "podio_segundo": 0,
-    "podio_terceiro": 0,
-    "Rating_Medio": 1935.0,
-    "Pontos_por_Torneio": 7.0,
-    "Maior_Pontuacao": 20,
-    "Menor_Ranking": 1,
-    "Participacoes": 3,
-    "Posicao": 150,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 151,
+    "Movimento": -2,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "vencedores": "chicov",
@@ -1457,9 +1457,9 @@
     "Maior_Pontuacao": 16,
     "Menor_Ranking": 1,
     "Participacoes": 4,
-    "Posicao": 155,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 156,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "Farofa_de_Bacon",
@@ -1474,9 +1474,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 1,
-    "Posicao": 157,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 158,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "vencedores": "L_da_Silva",
