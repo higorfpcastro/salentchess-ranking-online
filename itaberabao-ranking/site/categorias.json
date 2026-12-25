@@ -183,8 +183,8 @@
     "Menor_Ranking": 13,
     "Participacoes": 4,
     "Posicao": 204,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1200–1299",
@@ -200,8 +200,8 @@
     "Menor_Ranking": 11,
     "Participacoes": 3,
     "Posicao": 243,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1200–1299",
@@ -302,8 +302,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 22,
     "Posicao": 121,
-    "Movimento": -1,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0,
+    "Movimento_Texto": "—"
   },
   {
     "Categoria": "1400–1499",
@@ -325,19 +325,19 @@
   {
     "Categoria": "1400–1499",
     "Nick": "hugo2006ofc",
-    "Pontos": 9,
-    "Desempenho_Medio": 1534.0,
+    "Pontos": 11,
+    "Desempenho_Medio": 1610.0,
     "podio_primeiro": 0,
     "podio_segundo": 0,
     "podio_terceiro": 0,
-    "Rating_Medio": 1486.0,
+    "Rating_Medio": 1473.0,
     "Pontos_por_Torneio": 1.0,
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 11,
-    "Participacoes": 8,
-    "Posicao": 227,
-    "Movimento": 21,
-    "Movimento_Texto": "↑ 21"
+    "Participacoes": 9,
+    "Posicao": 217,
+    "Movimento": 10,
+    "Movimento_Texto": "↑ 10"
   },
   {
     "Categoria": "1400–1499",
@@ -394,15 +394,15 @@
     "Categoria": "1500–1599",
     "Nick": "scalzibrunoinstagram",
     "Pontos": 103,
-    "Desempenho_Medio": 1493.0,
+    "Desempenho_Medio": 1491.0,
     "podio_primeiro": 0,
     "podio_segundo": 0,
     "podio_terceiro": 0,
-    "Rating_Medio": 1520.0,
+    "Rating_Medio": 1519.0,
     "Pontos_por_Torneio": 1.0,
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 6,
-    "Participacoes": 78,
+    "Participacoes": 79,
     "Posicao": 76,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -470,7 +470,7 @@
     "Pontos_por_Torneio": 3.0,
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 1,
-    "Participacoes": 262,
+    "Participacoes": 263,
     "Posicao": 14,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -488,9 +488,9 @@
     "Maior_Pontuacao": 22,
     "Menor_Ranking": 1,
     "Participacoes": 183,
-    "Posicao": 18,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 19,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1600–1699",
@@ -522,9 +522,9 @@
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 3,
     "Participacoes": 52,
-    "Posicao": 38,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 39,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1600–1699",
@@ -539,23 +539,23 @@
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 4,
     "Participacoes": 157,
-    "Posicao": 39,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 40,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1700–1799",
     "Nick": "Gilbertooliveira78",
-    "Pontos": 1307,
+    "Pontos": 1316,
     "Desempenho_Medio": 1778.0,
     "podio_primeiro": 2,
     "podio_segundo": 9,
-    "podio_terceiro": 7,
+    "podio_terceiro": 8,
     "Rating_Medio": 1783.0,
     "Pontos_por_Torneio": 6.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 223,
+    "Participacoes": 224,
     "Posicao": 4,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -631,7 +631,7 @@
   {
     "Categoria": "1800–1899",
     "Nick": "fumecador",
-    "Pontos": 1963,
+    "Pontos": 1969,
     "Desempenho_Medio": 1841.0,
     "podio_primeiro": 6,
     "podio_segundo": 11,
@@ -640,7 +640,7 @@
     "Pontos_por_Torneio": 7.0,
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
-    "Participacoes": 293,
+    "Participacoes": 294,
     "Posicao": 1,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -648,7 +648,7 @@
   {
     "Categoria": "1800–1899",
     "Nick": "LevyRodrigues",
-    "Pontos": 1804,
+    "Pontos": 1813,
     "Desempenho_Medio": 1787.0,
     "podio_primeiro": 14,
     "podio_segundo": 22,
@@ -657,7 +657,7 @@
     "Pontos_por_Torneio": 8.0,
     "Maior_Pontuacao": 30,
     "Menor_Ranking": 1,
-    "Participacoes": 216,
+    "Participacoes": 217,
     "Posicao": 2,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -675,9 +675,9 @@
     "Maior_Pontuacao": 29,
     "Menor_Ranking": 1,
     "Participacoes": 103,
-    "Posicao": 5,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Posicao": 6,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "1800–1899",
@@ -733,8 +733,8 @@
   {
     "Categoria": "1900–1999",
     "Nick": "capapreta999",
-    "Pontos": 1012,
-    "Desempenho_Medio": 2001.0,
+    "Pontos": 1020,
+    "Desempenho_Medio": 2002.0,
     "podio_primeiro": 18,
     "podio_segundo": 14,
     "podio_terceiro": 10,
@@ -742,7 +742,7 @@
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 106,
+    "Participacoes": 107,
     "Posicao": 8,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -750,8 +750,8 @@
   {
     "Categoria": "1900–1999",
     "Nick": "Braziljr1",
-    "Pontos": 997,
-    "Desempenho_Medio": 1866.0,
+    "Pontos": 1001,
+    "Desempenho_Medio": 1863.0,
     "podio_primeiro": 10,
     "podio_segundo": 10,
     "podio_terceiro": 8,
@@ -759,7 +759,7 @@
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 27,
     "Menor_Ranking": 1,
-    "Participacoes": 100,
+    "Participacoes": 101,
     "Posicao": 9,
     "Movimento": 0,
     "Movimento_Texto": "—"
@@ -801,7 +801,7 @@
   {
     "Categoria": "2000–2099",
     "Nick": "filhosdavelha",
-    "Pontos": 1078,
+    "Pontos": 1084,
     "Desempenho_Medio": 2066.0,
     "podio_primeiro": 11,
     "podio_segundo": 12,
@@ -810,10 +810,10 @@
     "Pontos_por_Torneio": 7.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 165,
-    "Posicao": 6,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Participacoes": 166,
+    "Posicao": 7,
+    "Movimento": -1,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Categoria": "2000–2099",
@@ -835,19 +835,19 @@
   {
     "Categoria": "2000–2099",
     "Nick": "P3rsa",
-    "Pontos": 749,
-    "Desempenho_Medio": 1946.0,
-    "podio_primeiro": 6,
+    "Pontos": 765,
+    "Desempenho_Medio": 1948.0,
+    "podio_primeiro": 7,
     "podio_segundo": 16,
     "podio_terceiro": 8,
     "Rating_Medio": 2000.0,
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 72,
-    "Posicao": 19,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Participacoes": 73,
+    "Posicao": 18,
+    "Movimento": 1,
+    "Movimento_Texto": "↑ 1"
   },
   {
     "Categoria": "2000–2099",
@@ -886,19 +886,19 @@
   {
     "Categoria": "2100–2199",
     "Nick": "XadrezDinelly",
-    "Pontos": 1076,
-    "Desempenho_Medio": 2035.0,
+    "Pontos": 1088,
+    "Desempenho_Medio": 2036.0,
     "podio_primeiro": 17,
-    "podio_segundo": 12,
+    "podio_segundo": 13,
     "podio_terceiro": 13,
     "Rating_Medio": 2121.0,
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 105,
-    "Posicao": 7,
-    "Movimento": 0,
-    "Movimento_Texto": "—"
+    "Participacoes": 106,
+    "Posicao": 5,
+    "Movimento": 2,
+    "Movimento_Texto": "↑ 2"
   },
   {
     "Categoria": "2100–2199",
