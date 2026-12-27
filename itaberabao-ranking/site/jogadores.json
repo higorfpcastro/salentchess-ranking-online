@@ -1,7 +1,7 @@
 [
   {
     "Nick": "fumecador",
-    "Pontos": 1981,
+    "Pontos": 1989,
     "Desempenho_Medio": 1841.0,
     "podio_primeiro": 6,
     "podio_segundo": 11,
@@ -10,7 +10,7 @@
     "Pontos_por_Torneio": 7.0,
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
-    "Participacoes": 295,
+    "Participacoes": 296,
     "Posicao": 1,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -49,35 +49,51 @@
   },
   {
     "Nick": "Gilbertooliveira78",
-    "Pontos": 1316,
-    "Desempenho_Medio": 1778.0,
+    "Pontos": 1319,
+    "Desempenho_Medio": 1777.0,
     "podio_primeiro": 2,
     "podio_segundo": 9,
     "podio_terceiro": 8,
-    "Rating_Medio": 1783.0,
+    "Rating_Medio": 1782.0,
     "Pontos_por_Torneio": 6.0,
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
-    "Participacoes": 224,
+    "Participacoes": 225,
     "Posicao": 4,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
   },
   {
+    "Nick": "filhosdavelha",
+    "Pontos": 1096,
+    "Desempenho_Medio": 2068.0,
+    "podio_primeiro": 11,
+    "podio_segundo": 12,
+    "podio_terceiro": 16,
+    "Rating_Medio": 2000.0,
+    "Pontos_por_Torneio": 7.0,
+    "Maior_Pontuacao": 24,
+    "Menor_Ranking": 1,
+    "Participacoes": 167,
+    "Posicao": 5,
+    "Movimento": 2.0,
+    "Movimento_Texto": "↑ 2"
+  },
+  {
     "Nick": "XadrezDinelly",
-    "Pontos": 1088,
+    "Pontos": 1096,
     "Desempenho_Medio": 2036.0,
     "podio_primeiro": 17,
     "podio_segundo": 13,
     "podio_terceiro": 13,
-    "Rating_Medio": 2121.0,
+    "Rating_Medio": 2122.0,
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 106,
-    "Posicao": 5,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Participacoes": 107,
+    "Posicao": 6,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "ELEFANTE19",
@@ -91,38 +107,22 @@
     "Maior_Pontuacao": 29,
     "Menor_Ranking": 1,
     "Participacoes": 103,
-    "Posicao": 6,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
-  },
-  {
-    "Nick": "filhosdavelha",
-    "Pontos": 1084,
-    "Desempenho_Medio": 2066.0,
-    "podio_primeiro": 11,
-    "podio_segundo": 12,
-    "podio_terceiro": 16,
-    "Rating_Medio": 2000.0,
-    "Pontos_por_Torneio": 7.0,
-    "Maior_Pontuacao": 24,
-    "Menor_Ranking": 1,
-    "Participacoes": 166,
     "Posicao": 7,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "capapreta999",
-    "Pontos": 1040,
-    "Desempenho_Medio": 2003.0,
-    "podio_primeiro": 19,
+    "Pontos": 1058,
+    "Desempenho_Medio": 2006.0,
+    "podio_primeiro": 20,
     "podio_segundo": 14,
     "podio_terceiro": 10,
     "Rating_Medio": 1963.0,
     "Pontos_por_Torneio": 10.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 108,
+    "Participacoes": 109,
     "Posicao": 8,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -193,8 +193,8 @@
   },
   {
     "Nick": "Stormy-ChessWorld",
-    "Pontos": 832,
-    "Desempenho_Medio": 1981.0,
+    "Pontos": 841,
+    "Desempenho_Medio": 1978.0,
     "podio_primeiro": 20,
     "podio_segundo": 9,
     "podio_terceiro": 6,
@@ -202,10 +202,26 @@
     "Pontos_por_Torneio": 14.0,
     "Maior_Pontuacao": 31,
     "Menor_Ranking": 1,
-    "Participacoes": 59,
+    "Participacoes": 60,
     "Posicao": 13,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
+  },
+  {
+    "Nick": "VicenTeChes",
+    "Pontos": 809,
+    "Desempenho_Medio": 1680.0,
+    "podio_primeiro": 2,
+    "podio_segundo": 0,
+    "podio_terceiro": 6,
+    "Rating_Medio": 1680.0,
+    "Pontos_por_Torneio": 3.0,
+    "Maior_Pontuacao": 12,
+    "Menor_Ranking": 1,
+    "Participacoes": 265,
+    "Posicao": 14,
+    "Movimento": 1.0,
+    "Movimento_Texto": "↑ 1"
   },
   {
     "Nick": "Thunder2021",
@@ -219,22 +235,6 @@
     "Maior_Pontuacao": 24,
     "Menor_Ranking": 1,
     "Participacoes": 85,
-    "Posicao": 14,
-    "Movimento": 1.0,
-    "Movimento_Texto": "↑ 1"
-  },
-  {
-    "Nick": "VicenTeChes",
-    "Pontos": 807,
-    "Desempenho_Medio": 1681.0,
-    "podio_primeiro": 2,
-    "podio_segundo": 0,
-    "podio_terceiro": 6,
-    "Rating_Medio": 1680.0,
-    "Pontos_por_Torneio": 3.0,
-    "Maior_Pontuacao": 12,
-    "Menor_Ranking": 1,
-    "Participacoes": 264,
     "Posicao": 15,
     "Movimento": -1.0,
     "Movimento_Texto": "↓ 1"
@@ -256,6 +256,22 @@
     "Movimento_Texto": "—"
   },
   {
+    "Nick": "liki",
+    "Pontos": 770,
+    "Desempenho_Medio": 1617.0,
+    "podio_primeiro": 2,
+    "podio_segundo": 3,
+    "podio_terceiro": 10,
+    "Rating_Medio": 1691.0,
+    "Pontos_por_Torneio": 4.0,
+    "Maior_Pontuacao": 22,
+    "Menor_Ranking": 1,
+    "Participacoes": 185,
+    "Posicao": 17,
+    "Movimento": 2.0,
+    "Movimento_Texto": "↑ 2"
+  },
+  {
     "Nick": "P3rsa",
     "Pontos": 768,
     "Desempenho_Medio": 1944.0,
@@ -267,9 +283,9 @@
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
     "Participacoes": 74,
-    "Posicao": 17,
-    "Movimento": 1.0,
-    "Movimento_Texto": "↑ 1"
+    "Posicao": 18,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "rolandobrazil",
@@ -283,25 +299,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 144,
-    "Posicao": 18,
+    "Posicao": 19,
     "Movimento": -1.0,
     "Movimento_Texto": "↓ 1"
-  },
-  {
-    "Nick": "liki",
-    "Pontos": 762,
-    "Desempenho_Medio": 1617.0,
-    "podio_primeiro": 2,
-    "podio_segundo": 3,
-    "podio_terceiro": 10,
-    "Rating_Medio": 1691.0,
-    "Pontos_por_Torneio": 4.0,
-    "Maior_Pontuacao": 22,
-    "Menor_Ranking": 1,
-    "Participacoes": 184,
-    "Posicao": 19,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
   },
   {
     "Nick": "Leonilson",
@@ -337,8 +337,8 @@
   },
   {
     "Nick": "Jeronimo81",
-    "Pontos": 570,
-    "Desempenho_Medio": 1800.0,
+    "Pontos": 582,
+    "Desempenho_Medio": 1802.0,
     "podio_primeiro": 5,
     "podio_segundo": 8,
     "podio_terceiro": 8,
@@ -346,7 +346,7 @@
     "Pontos_por_Torneio": 8.0,
     "Maior_Pontuacao": 28,
     "Menor_Ranking": 1,
-    "Participacoes": 70,
+    "Participacoes": 71,
     "Posicao": 22,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -401,7 +401,7 @@
   },
   {
     "Nick": "Phernando39",
-    "Pontos": 450,
+    "Pontos": 456,
     "Desempenho_Medio": 1755.0,
     "podio_primeiro": 2,
     "podio_segundo": 0,
@@ -410,7 +410,7 @@
     "Pontos_por_Torneio": 4.0,
     "Maior_Pontuacao": 16,
     "Menor_Ranking": 1,
-    "Participacoes": 127,
+    "Participacoes": 128,
     "Posicao": 26,
     "Movimento": 0.0,
     "Movimento_Texto": "—"
@@ -608,6 +608,22 @@
     "Movimento_Texto": "—"
   },
   {
+    "Nick": "aprendizscuto",
+    "Pontos": 292,
+    "Desempenho_Medio": 1556.0,
+    "podio_primeiro": 0,
+    "podio_segundo": 0,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1613.0,
+    "Pontos_por_Torneio": 2.0,
+    "Maior_Pontuacao": 12,
+    "Menor_Ranking": 4,
+    "Participacoes": 158,
+    "Posicao": 39,
+    "Movimento": 1.0,
+    "Movimento_Texto": "↑ 1"
+  },
+  {
     "Nick": "moleti65",
     "Pontos": 290,
     "Desempenho_Medio": 1653.0,
@@ -619,25 +635,9 @@
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 3,
     "Participacoes": 52,
-    "Posicao": 39,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
-  },
-  {
-    "Nick": "aprendizscuto",
-    "Pontos": 290,
-    "Desempenho_Medio": 1557.0,
-    "podio_primeiro": 0,
-    "podio_segundo": 0,
-    "podio_terceiro": 0,
-    "Rating_Medio": 1614.0,
-    "Pontos_por_Torneio": 2.0,
-    "Maior_Pontuacao": 12,
-    "Menor_Ranking": 4,
-    "Participacoes": 157,
     "Posicao": 40,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Leominduin",
@@ -672,9 +672,25 @@
     "Movimento_Texto": "—"
   },
   {
+    "Nick": "ThiagoLiberato",
+    "Pontos": 255,
+    "Desempenho_Medio": 1994.0,
+    "podio_primeiro": 1,
+    "podio_segundo": 3,
+    "podio_terceiro": 3,
+    "Rating_Medio": 1953.0,
+    "Pontos_por_Torneio": 8.0,
+    "Maior_Pontuacao": 21,
+    "Menor_Ranking": 1,
+    "Participacoes": 33,
+    "Posicao": 43,
+    "Movimento": 2.0,
+    "Movimento_Texto": "↑ 2"
+  },
+  {
     "Nick": "malonepracinha",
-    "Pontos": 249,
-    "Desempenho_Medio": 1811.0,
+    "Pontos": 255,
+    "Desempenho_Medio": 1812.0,
     "podio_primeiro": 1,
     "podio_segundo": 2,
     "podio_terceiro": 2,
@@ -682,10 +698,10 @@
     "Pontos_por_Torneio": 7.0,
     "Maior_Pontuacao": 16,
     "Menor_Ranking": 1,
-    "Participacoes": 38,
-    "Posicao": 43,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Participacoes": 39,
+    "Posicao": 44,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "adrianojosepereira3",
@@ -699,30 +715,14 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 30,
-    "Posicao": 44,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
-  },
-  {
-    "Nick": "ThiagoLiberato",
-    "Pontos": 242,
-    "Desempenho_Medio": 1993.0,
-    "podio_primeiro": 1,
-    "podio_segundo": 3,
-    "podio_terceiro": 2,
-    "Rating_Medio": 1952.0,
-    "Pontos_por_Torneio": 8.0,
-    "Maior_Pontuacao": 21,
-    "Menor_Ranking": 1,
-    "Participacoes": 32,
     "Posicao": 45,
-    "Movimento": 1.0,
-    "Movimento_Texto": "↑ 1"
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "RicardoLLopes",
-    "Pontos": 236,
-    "Desempenho_Medio": 1770.0,
+    "Pontos": 242,
+    "Desempenho_Medio": 1779.0,
     "podio_primeiro": 3,
     "podio_segundo": 2,
     "podio_terceiro": 1,
@@ -730,10 +730,10 @@
     "Pontos_por_Torneio": 6.0,
     "Maior_Pontuacao": 22,
     "Menor_Ranking": 1,
-    "Participacoes": 38,
+    "Participacoes": 39,
     "Posicao": 46,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "StockNekinho",
@@ -780,8 +780,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 15,
     "Posicao": 49,
-    "Movimento": 3.0,
-    "Movimento_Texto": "↑ 3"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Balzabouth",
@@ -796,8 +796,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 44,
     "Posicao": 50,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "EspancadordeMoises",
@@ -812,8 +812,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 17,
     "Posicao": 51,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "windsonmama25",
@@ -828,8 +828,24 @@
     "Menor_Ranking": 1,
     "Participacoes": 17,
     "Posicao": 52,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
+  },
+  {
+    "Nick": "Ashletth",
+    "Pontos": 189,
+    "Desempenho_Medio": 1821.0,
+    "podio_primeiro": 1,
+    "podio_segundo": 1,
+    "podio_terceiro": 2,
+    "Rating_Medio": 1810.0,
+    "Pontos_por_Torneio": 7.0,
+    "Maior_Pontuacao": 18,
+    "Menor_Ranking": 1,
+    "Participacoes": 29,
+    "Posicao": 53,
+    "Movimento": 1.0,
+    "Movimento_Texto": "↑ 1"
   },
   {
     "Nick": "gleidsoncbm",
@@ -843,25 +859,9 @@
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 2,
     "Participacoes": 29,
-    "Posicao": 53,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
-  },
-  {
-    "Nick": "Ashletth",
-    "Pontos": 177,
-    "Desempenho_Medio": 1813.0,
-    "podio_primeiro": 1,
-    "podio_segundo": 1,
-    "podio_terceiro": 2,
-    "Rating_Medio": 1808.0,
-    "Pontos_por_Torneio": 6.0,
-    "Maior_Pontuacao": 18,
-    "Menor_Ranking": 1,
-    "Participacoes": 28,
     "Posicao": 54,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Tonystar111",
@@ -912,6 +912,22 @@
     "Movimento_Texto": "—"
   },
   {
+    "Nick": "Tigre_do_Sertao",
+    "Pontos": 137,
+    "Desempenho_Medio": 2007.0,
+    "podio_primeiro": 1,
+    "podio_segundo": 2,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1987.0,
+    "Pontos_por_Torneio": 7.0,
+    "Maior_Pontuacao": 24,
+    "Menor_Ranking": 1,
+    "Participacoes": 19,
+    "Posicao": 58,
+    "Movimento": 10.0,
+    "Movimento_Texto": "↑ 10"
+  },
+  {
     "Nick": "ProfessorCHESSVEJA",
     "Pontos": 135,
     "Desempenho_Medio": 1986.0,
@@ -923,9 +939,9 @@
     "Maior_Pontuacao": 31,
     "Menor_Ranking": 1,
     "Participacoes": 11,
-    "Posicao": 58,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 59,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "fraquinhoprachuchu",
@@ -939,9 +955,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 6,
     "Participacoes": 74,
-    "Posicao": 59,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 60,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "ccaso10",
@@ -955,9 +971,9 @@
     "Maior_Pontuacao": 17,
     "Menor_Ranking": 1,
     "Participacoes": 33,
-    "Posicao": 60,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 61,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "W_09",
@@ -971,9 +987,9 @@
     "Maior_Pontuacao": 10,
     "Menor_Ranking": 3,
     "Participacoes": 37,
-    "Posicao": 61,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 62,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Zangao",
@@ -987,9 +1003,9 @@
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 2,
     "Participacoes": 38,
-    "Posicao": 62,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 63,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "EdsonFaustino",
@@ -1003,9 +1019,9 @@
     "Maior_Pontuacao": 17,
     "Menor_Ranking": 1,
     "Participacoes": 42,
-    "Posicao": 63,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 64,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "EdOmar246",
@@ -1019,9 +1035,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 2,
     "Participacoes": 16,
-    "Posicao": 64,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 65,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "MoorSoldaten",
@@ -1035,9 +1051,9 @@
     "Maior_Pontuacao": 23,
     "Menor_Ranking": 1,
     "Participacoes": 25,
-    "Posicao": 65,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 66,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "ST0RMY",
@@ -1051,9 +1067,9 @@
     "Maior_Pontuacao": 27,
     "Menor_Ranking": 1,
     "Participacoes": 7,
-    "Posicao": 66,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 67,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "carevchess",
@@ -1067,25 +1083,9 @@
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 4,
     "Participacoes": 23,
-    "Posicao": 67,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
-  },
-  {
-    "Nick": "Tigre_do_Sertao",
-    "Pontos": 122,
-    "Desempenho_Medio": 2003.0,
-    "podio_primeiro": 1,
-    "podio_segundo": 1,
-    "podio_terceiro": 0,
-    "Rating_Medio": 1988.0,
-    "Pontos_por_Torneio": 7.0,
-    "Maior_Pontuacao": 24,
-    "Menor_Ranking": 1,
-    "Participacoes": 18,
     "Posicao": 68,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "nelsonlopes",
@@ -1116,8 +1116,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 52,
     "Posicao": 70,
-    "Movimento": 4.0,
-    "Movimento_Texto": "↑ 4"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "OmiCapivara",
@@ -1132,8 +1132,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 6,
     "Posicao": 71,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "neycaetano_ubatuba1",
@@ -1148,8 +1148,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 31,
     "Posicao": 72,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Causas1",
@@ -1164,8 +1164,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 61,
     "Posicao": 73,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Canal_Chessveja",
@@ -1180,8 +1180,8 @@
     "Menor_Ranking": 2,
     "Participacoes": 16,
     "Posicao": 74,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "HELIMELGAA",
@@ -1264,6 +1264,22 @@
     "Movimento_Texto": "—"
   },
   {
+    "Nick": "birinhajr",
+    "Pontos": 87,
+    "Desempenho_Medio": 1869.0,
+    "podio_primeiro": 2,
+    "podio_segundo": 1,
+    "podio_terceiro": 0,
+    "Rating_Medio": 2034.0,
+    "Pontos_por_Torneio": 7.0,
+    "Maior_Pontuacao": 20,
+    "Menor_Ranking": 1,
+    "Participacoes": 12,
+    "Posicao": 80,
+    "Movimento": 3.0,
+    "Movimento_Texto": "↑ 3"
+  },
+  {
     "Nick": "Alexandre_Santos_007",
     "Pontos": 87,
     "Desempenho_Medio": 1640.0,
@@ -1275,9 +1291,9 @@
     "Maior_Pontuacao": 13,
     "Menor_Ranking": 2,
     "Participacoes": 20,
-    "Posicao": 80,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 81,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "HigorFPCastro",
@@ -1291,9 +1307,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 31,
-    "Posicao": 81,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 82,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "ideias",
@@ -1307,25 +1323,9 @@
     "Maior_Pontuacao": 20,
     "Menor_Ranking": 1,
     "Participacoes": 9,
-    "Posicao": 82,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
-  },
-  {
-    "Nick": "birinhajr",
-    "Pontos": 84,
-    "Desempenho_Medio": 1838.0,
-    "podio_primeiro": 2,
-    "podio_segundo": 1,
-    "podio_terceiro": 0,
-    "Rating_Medio": 2035.0,
-    "Pontos_por_Torneio": 8.0,
-    "Maior_Pontuacao": 20,
-    "Menor_Ranking": 1,
-    "Participacoes": 11,
     "Posicao": 83,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Mikhailtaldonordeste",
@@ -1793,35 +1793,35 @@
   },
   {
     "Nick": "Mestrecafe2030",
-    "Pontos": 46,
-    "Desempenho_Medio": 1590.0,
+    "Pontos": 49,
+    "Desempenho_Medio": 1586.0,
     "podio_primeiro": 0,
     "podio_segundo": 0,
     "podio_terceiro": 0,
-    "Rating_Medio": 1682.0,
+    "Rating_Medio": 1680.0,
     "Pontos_por_Torneio": 4.0,
     "Maior_Pontuacao": 7,
     "Menor_Ranking": 4,
-    "Participacoes": 12,
+    "Participacoes": 13,
     "Posicao": 113,
-    "Movimento": 7.0,
-    "Movimento_Texto": "↑ 7"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "RickVeteris",
-    "Pontos": 45,
+    "Pontos": 49,
     "Desempenho_Medio": 1514.0,
     "podio_primeiro": 0,
     "podio_segundo": 0,
     "podio_terceiro": 0,
-    "Rating_Medio": 1567.0,
+    "Rating_Medio": 1569.0,
     "Pontos_por_Torneio": 2.0,
     "Maior_Pontuacao": 10,
     "Menor_Ranking": 7,
-    "Participacoes": 26,
+    "Participacoes": 27,
     "Posicao": 114,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Pank-San",
@@ -1836,8 +1836,8 @@
     "Menor_Ranking": 3,
     "Participacoes": 8,
     "Posicao": 115,
-    "Movimento": 13.0,
-    "Movimento_Texto": "↑ 13"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "NBmacovi",
@@ -1852,8 +1852,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 3,
     "Posicao": 116,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Bonora_Chess",
@@ -1868,8 +1868,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 10,
     "Posicao": 117,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Sr_PaulMorphy",
@@ -1884,8 +1884,8 @@
     "Menor_Ranking": 2,
     "Participacoes": 6,
     "Posicao": 118,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "KingSolomon64",
@@ -1900,8 +1900,8 @@
     "Menor_Ranking": 2,
     "Participacoes": 5,
     "Posicao": 119,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "carlosmaia",
@@ -1916,8 +1916,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 10,
     "Posicao": 120,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "gsiv18van",
@@ -1932,8 +1932,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 13,
     "Posicao": 121,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "FabianoElord",
@@ -1948,8 +1948,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 22,
     "Posicao": 122,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Peixinho38",
@@ -1964,8 +1964,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 2,
     "Posicao": 123,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Mestre-Demas",
@@ -1980,8 +1980,8 @@
     "Menor_Ranking": 2,
     "Participacoes": 6,
     "Posicao": 124,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "vassily_capivarov",
@@ -1996,8 +1996,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 13,
     "Posicao": 125,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "DavidStriker44",
@@ -2012,8 +2012,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 4,
     "Posicao": 126,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "reidapatolandia",
@@ -2028,8 +2028,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 3,
     "Posicao": 127,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "OXXENTE",
@@ -2044,8 +2044,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 8,
     "Posicao": 128,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Raditura",
@@ -2576,6 +2576,22 @@
     "Movimento_Texto": "—"
   },
   {
+    "Nick": "CapivaradeBoituva",
+    "Pontos": 20,
+    "Desempenho_Medio": 1860.0,
+    "podio_primeiro": 0,
+    "podio_segundo": 0,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1758.0,
+    "Pontos_por_Torneio": 2.0,
+    "Maior_Pontuacao": 4,
+    "Menor_Ranking": 10,
+    "Participacoes": 13,
+    "Posicao": 162,
+    "Movimento": 5.0,
+    "Movimento_Texto": "↑ 5"
+  },
+  {
     "Nick": "lll_King_of_evil_lll",
     "Pontos": 20,
     "Desempenho_Medio": 1706.0,
@@ -2587,9 +2603,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 10,
     "Participacoes": 9,
-    "Posicao": 162,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 163,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "NerDBodyBuilDeR",
@@ -2603,9 +2619,9 @@
     "Maior_Pontuacao": 11,
     "Menor_Ranking": 5,
     "Participacoes": 5,
-    "Posicao": 163,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 164,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Dida0901",
@@ -2619,9 +2635,9 @@
     "Maior_Pontuacao": 13,
     "Menor_Ranking": 3,
     "Participacoes": 4,
-    "Posicao": 164,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 165,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "papainoel2025",
@@ -2635,9 +2651,9 @@
     "Maior_Pontuacao": 12,
     "Menor_Ranking": 5,
     "Participacoes": 2,
-    "Posicao": 165,
-    "Movimento": 0.0,
-    "Movimento_Texto": "—"
+    "Posicao": 166,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "zenildosilva",
@@ -2651,25 +2667,9 @@
     "Maior_Pontuacao": 16,
     "Menor_Ranking": 2,
     "Participacoes": 4,
-    "Posicao": 166,
-    "Movimento": 14.0,
-    "Movimento_Texto": "↑ 14"
-  },
-  {
-    "Nick": "CapivaradeBoituva",
-    "Pontos": 18,
-    "Desempenho_Medio": 1819.0,
-    "podio_primeiro": 0,
-    "podio_segundo": 0,
-    "podio_terceiro": 0,
-    "Rating_Medio": 1760.0,
-    "Pontos_por_Torneio": 2.0,
-    "Maior_Pontuacao": 4,
-    "Menor_Ranking": 10,
-    "Participacoes": 12,
     "Posicao": 167,
-    "Movimento": 10.0,
-    "Movimento_Texto": "↑ 10"
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Echo79",
@@ -2684,8 +2684,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 7,
     "Posicao": 168,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "kreitoss",
@@ -2700,8 +2700,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 15,
     "Posicao": 169,
-    "Movimento": 9.0,
-    "Movimento_Texto": "↑ 9"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Nunes6",
@@ -2716,8 +2716,8 @@
     "Menor_Ranking": 3,
     "Participacoes": 11,
     "Posicao": 170,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "e81-e82-e83",
@@ -2732,8 +2732,8 @@
     "Menor_Ranking": 9,
     "Participacoes": 14,
     "Posicao": 171,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Papaxibemano",
@@ -2748,8 +2748,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 11,
     "Posicao": 172,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "AVICII_TW",
@@ -2764,8 +2764,8 @@
     "Menor_Ranking": 7,
     "Participacoes": 5,
     "Posicao": 173,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "clauberfmartins",
@@ -2780,8 +2780,8 @@
     "Menor_Ranking": 2,
     "Participacoes": 1,
     "Posicao": 174,
-    "Movimento": null,
-    "Movimento_Texto": "NOVO"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "luandson",
@@ -2796,8 +2796,8 @@
     "Menor_Ranking": 8,
     "Participacoes": 5,
     "Posicao": 175,
-    "Movimento": -4.0,
-    "Movimento_Texto": "↓ 4"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "bootstrap_devil",
@@ -2812,8 +2812,8 @@
     "Menor_Ranking": 9,
     "Participacoes": 5,
     "Posicao": 176,
-    "Movimento": -4.0,
-    "Movimento_Texto": "↓ 4"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "lucena2007",
@@ -2828,8 +2828,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 4,
     "Posicao": 177,
-    "Movimento": -4.0,
-    "Movimento_Texto": "↓ 4"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "AlexRevolledo",
@@ -2844,8 +2844,8 @@
     "Menor_Ranking": 5,
     "Participacoes": 6,
     "Posicao": 178,
-    "Movimento": -4.0,
-    "Movimento_Texto": "↓ 4"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "ECerruti",
@@ -2860,8 +2860,8 @@
     "Menor_Ranking": 9,
     "Participacoes": 12,
     "Posicao": 179,
-    "Movimento": -4.0,
-    "Movimento_Texto": "↓ 4"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "L_da_Silva",
@@ -2876,8 +2876,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 1,
     "Posicao": 180,
-    "Movimento": -4.0,
-    "Movimento_Texto": "↓ 4"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Evercito",
@@ -2892,8 +2892,8 @@
     "Menor_Ranking": 3,
     "Participacoes": 6,
     "Posicao": 181,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "wilsom7",
@@ -2908,8 +2908,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 8,
     "Posicao": 182,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "DesconheciD",
@@ -2924,8 +2924,8 @@
     "Menor_Ranking": 3,
     "Participacoes": 1,
     "Posicao": 183,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Ismael1984",
@@ -2940,8 +2940,8 @@
     "Menor_Ranking": 5,
     "Participacoes": 2,
     "Posicao": 184,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "edercorreia2016",
@@ -2956,8 +2956,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 1,
     "Posicao": 185,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Mitsuki1929",
@@ -2972,8 +2972,8 @@
     "Menor_Ranking": 2,
     "Participacoes": 1,
     "Posicao": 186,
-    "Movimento": -1.0,
-    "Movimento_Texto": "↓ 1"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "douglas_chess",
@@ -2988,8 +2988,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 1,
     "Posicao": 187,
-    "Movimento": null,
-    "Movimento_Texto": "NOVO"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Macaco-loco-XBA",
@@ -3004,8 +3004,8 @@
     "Menor_Ranking": 9,
     "Participacoes": 5,
     "Posicao": 188,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Marcelao",
@@ -3020,8 +3020,8 @@
     "Menor_Ranking": 8,
     "Participacoes": 5,
     "Posicao": 189,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "tico67",
@@ -3036,8 +3036,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 8,
     "Posicao": 190,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "betobastos",
@@ -3052,8 +3052,8 @@
     "Menor_Ranking": 7,
     "Participacoes": 7,
     "Posicao": 191,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "CarniworA",
@@ -3068,8 +3068,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 1,
     "Posicao": 192,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "pamelaBruno",
@@ -3084,8 +3084,8 @@
     "Menor_Ranking": 5,
     "Participacoes": 2,
     "Posicao": 193,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "LojadoJaquesBr",
@@ -3100,8 +3100,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 7,
     "Posicao": 194,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Dany_Sombrio",
@@ -3116,8 +3116,8 @@
     "Menor_Ranking": 7,
     "Participacoes": 3,
     "Posicao": 195,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "oNekinho38",
@@ -3132,8 +3132,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 3,
     "Posicao": 196,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "X-3100",
@@ -3148,8 +3148,8 @@
     "Menor_Ranking": 2,
     "Participacoes": 4,
     "Posicao": 197,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Ildhanny",
@@ -3164,8 +3164,8 @@
     "Menor_Ranking": 7,
     "Participacoes": 2,
     "Posicao": 198,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "DrNeutrofilo",
@@ -3180,8 +3180,8 @@
     "Menor_Ranking": 2,
     "Participacoes": 1,
     "Posicao": 199,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "mmessias19",
@@ -3196,8 +3196,8 @@
     "Menor_Ranking": 7,
     "Participacoes": 4,
     "Posicao": 200,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "GilsonRosa",
@@ -3212,8 +3212,8 @@
     "Menor_Ranking": 3,
     "Participacoes": 1,
     "Posicao": 201,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Juan_HerreraM",
@@ -3228,8 +3228,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 2,
     "Posicao": 202,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Espinosa44",
@@ -3244,8 +3244,8 @@
     "Menor_Ranking": 3,
     "Participacoes": 1,
     "Posicao": 203,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "ivo83",
@@ -3260,8 +3260,8 @@
     "Menor_Ranking": 1,
     "Participacoes": 2,
     "Posicao": 204,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "carper11",
@@ -3276,8 +3276,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 2,
     "Posicao": 205,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Vagnertavares83",
@@ -3292,8 +3292,8 @@
     "Menor_Ranking": 13,
     "Participacoes": 4,
     "Posicao": 206,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "henriquerosendo",
@@ -3308,8 +3308,8 @@
     "Menor_Ranking": 9,
     "Participacoes": 2,
     "Posicao": 207,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "fandrade",
@@ -3324,8 +3324,8 @@
     "Menor_Ranking": 8,
     "Participacoes": 13,
     "Posicao": 208,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "samurai27",
@@ -3340,8 +3340,8 @@
     "Menor_Ranking": 12,
     "Participacoes": 7,
     "Posicao": 209,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "AndersonBalieiro",
@@ -3356,8 +3356,8 @@
     "Menor_Ranking": 10,
     "Participacoes": 6,
     "Posicao": 210,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Luca456A",
@@ -3372,8 +3372,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 18,
     "Posicao": 211,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Magia-Negra",
@@ -3388,8 +3388,8 @@
     "Menor_Ranking": 8,
     "Participacoes": 5,
     "Posicao": 212,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Nick12344",
@@ -3404,8 +3404,8 @@
     "Menor_Ranking": 3,
     "Participacoes": 1,
     "Posicao": 213,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "SAT_BATURITE_SAT",
@@ -3420,8 +3420,8 @@
     "Menor_Ranking": 4,
     "Participacoes": 1,
     "Posicao": 214,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "macgyversp",
@@ -3436,8 +3436,8 @@
     "Menor_Ranking": 5,
     "Participacoes": 1,
     "Posicao": 215,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Aderbaldo",
@@ -3452,8 +3452,8 @@
     "Menor_Ranking": 7,
     "Participacoes": 1,
     "Posicao": 216,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "CORRIEA",
@@ -3468,8 +3468,8 @@
     "Menor_Ranking": 6,
     "Participacoes": 2,
     "Posicao": 217,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "Gabchess",
@@ -3484,8 +3484,8 @@
     "Menor_Ranking": 7,
     "Participacoes": 4,
     "Posicao": 218,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
   },
   {
     "Nick": "hugo2006ofc",
@@ -3500,8 +3500,24 @@
     "Menor_Ranking": 11,
     "Participacoes": 9,
     "Posicao": 219,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Movimento": 0.0,
+    "Movimento_Texto": "—"
+  },
+  {
+    "Nick": "invictuspawn",
+    "Pontos": 10,
+    "Desempenho_Medio": 1904.0,
+    "podio_primeiro": 0,
+    "podio_segundo": 0,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1864.0,
+    "Pontos_por_Torneio": 10.0,
+    "Maior_Pontuacao": 10,
+    "Menor_Ranking": 7,
+    "Participacoes": 1,
+    "Posicao": 220,
+    "Movimento": null,
+    "Movimento_Texto": "NOVO"
   },
   {
     "Nick": "CapaPletaXD1",
@@ -3515,9 +3531,9 @@
     "Maior_Pontuacao": 10,
     "Menor_Ranking": 9,
     "Participacoes": 2,
-    "Posicao": 220,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 221,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "vouperdertodas",
@@ -3531,9 +3547,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 8,
     "Participacoes": 13,
-    "Posicao": 221,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 222,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "gambito09",
@@ -3547,9 +3563,9 @@
     "Maior_Pontuacao": 10,
     "Menor_Ranking": 6,
     "Participacoes": 1,
-    "Posicao": 222,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 223,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "IdkPlay0",
@@ -3563,9 +3579,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 11,
     "Participacoes": 3,
-    "Posicao": 223,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 224,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "adrianosampaioBR",
@@ -3579,9 +3595,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 6,
     "Participacoes": 14,
-    "Posicao": 224,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 225,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "kasparuimov",
@@ -3595,9 +3611,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 10,
     "Participacoes": 4,
-    "Posicao": 225,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 226,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "ChessHakai",
@@ -3611,9 +3627,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 11,
     "Participacoes": 2,
-    "Posicao": 226,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 227,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "rocato",
@@ -3627,9 +3643,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 4,
     "Participacoes": 2,
-    "Posicao": 227,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 228,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "guigafmoraes",
@@ -3643,9 +3659,9 @@
     "Maior_Pontuacao": 9,
     "Menor_Ranking": 5,
     "Participacoes": 3,
-    "Posicao": 228,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 229,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "maria66",
@@ -3659,9 +3675,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 10,
     "Participacoes": 4,
-    "Posicao": 229,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 230,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Ly_Neck",
@@ -3675,9 +3691,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 7,
     "Participacoes": 8,
-    "Posicao": 230,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 231,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Ale-082010",
@@ -3691,9 +3707,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 5,
     "Participacoes": 3,
-    "Posicao": 231,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 232,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "I_b4estudos",
@@ -3707,9 +3723,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 4,
     "Participacoes": 1,
-    "Posicao": 232,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 233,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Atom_Rezeiluj",
@@ -3723,9 +3739,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 6,
     "Participacoes": 1,
-    "Posicao": 233,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 234,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Xerifechess",
@@ -3739,9 +3755,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 4,
     "Participacoes": 2,
-    "Posicao": 234,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 235,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Viandro",
@@ -3755,9 +3771,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 8,
     "Participacoes": 1,
-    "Posicao": 235,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 236,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "MrLorenzov",
@@ -3771,9 +3787,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 5,
     "Participacoes": 2,
-    "Posicao": 236,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 237,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "fosforoazul",
@@ -3787,9 +3803,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 8,
     "Participacoes": 1,
-    "Posicao": 237,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 238,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Hunter04",
@@ -3803,9 +3819,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 6,
     "Participacoes": 1,
-    "Posicao": 238,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 239,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Brunomarcal",
@@ -3819,9 +3835,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 14,
     "Participacoes": 4,
-    "Posicao": 239,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 240,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "fernando38",
@@ -3835,9 +3851,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 6,
     "Participacoes": 1,
-    "Posicao": 240,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 241,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "JFrancisco",
@@ -3851,9 +3867,9 @@
     "Maior_Pontuacao": 8,
     "Menor_Ranking": 4,
     "Participacoes": 2,
-    "Posicao": 241,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 242,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Zebradozaire",
@@ -3867,9 +3883,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 3,
     "Participacoes": 3,
-    "Posicao": 242,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 243,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "ganderner1",
@@ -3883,9 +3899,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 9,
     "Participacoes": 2,
-    "Posicao": 243,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 244,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "daminha",
@@ -3899,9 +3915,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 13,
     "Participacoes": 2,
-    "Posicao": 244,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 245,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "tiago_666",
@@ -3915,9 +3931,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 11,
     "Participacoes": 3,
-    "Posicao": 245,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 246,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "lukazz10",
@@ -3931,9 +3947,9 @@
     "Maior_Pontuacao": 7,
     "Menor_Ranking": 10,
     "Participacoes": 1,
-    "Posicao": 246,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 247,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "SupremerIzael",
@@ -3947,9 +3963,9 @@
     "Maior_Pontuacao": 7,
     "Menor_Ranking": 9,
     "Participacoes": 1,
-    "Posicao": 247,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 248,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "danger-perigo",
@@ -3963,9 +3979,9 @@
     "Maior_Pontuacao": 7,
     "Menor_Ranking": 10,
     "Participacoes": 1,
-    "Posicao": 248,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 249,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "FRACOQUEBATE_JMC86",
@@ -3979,9 +3995,9 @@
     "Maior_Pontuacao": 7,
     "Menor_Ranking": 9,
     "Participacoes": 2,
-    "Posicao": 249,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 250,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "evermatto",
@@ -3995,9 +4011,9 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 9,
     "Participacoes": 11,
-    "Posicao": 250,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 251,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "vivoangelo",
@@ -4011,9 +4027,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 19,
     "Participacoes": 4,
-    "Posicao": 251,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 252,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "TRON120P0",
@@ -4027,9 +4043,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 8,
     "Participacoes": 1,
-    "Posicao": 252,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 253,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "BlusRS",
@@ -4043,9 +4059,9 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 10,
     "Participacoes": 3,
-    "Posicao": 253,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 254,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Showdrez",
@@ -4059,9 +4075,9 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 10,
     "Participacoes": 3,
-    "Posicao": 254,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 255,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "MarcusMorato",
@@ -4075,9 +4091,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 8,
     "Participacoes": 1,
-    "Posicao": 255,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 256,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "motacta30",
@@ -4091,9 +4107,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 11,
     "Participacoes": 2,
-    "Posicao": 256,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 257,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Cicrao30",
@@ -4107,9 +4123,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 8,
     "Participacoes": 1,
-    "Posicao": 257,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 258,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Alcideasantana",
@@ -4123,9 +4139,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 13,
     "Participacoes": 2,
-    "Posicao": 258,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 259,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Meujael020",
@@ -4139,9 +4155,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 8,
     "Participacoes": 3,
-    "Posicao": 259,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 260,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "zeuswilliam",
@@ -4155,9 +4171,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 7,
     "Participacoes": 3,
-    "Posicao": 260,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 261,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Freitasjr",
@@ -4171,9 +4187,9 @@
     "Maior_Pontuacao": 6,
     "Menor_Ranking": 10,
     "Participacoes": 3,
-    "Posicao": 261,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 262,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "kleberdomus",
@@ -4187,9 +4203,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 13,
     "Participacoes": 1,
-    "Posicao": 262,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 263,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "enxadrismo",
@@ -4203,9 +4219,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 14,
     "Participacoes": 3,
-    "Posicao": 263,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 264,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "wagnerjti",
@@ -4219,9 +4235,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 10,
     "Participacoes": 1,
-    "Posicao": 264,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 265,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Gita",
@@ -4235,9 +4251,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 9,
     "Participacoes": 1,
-    "Posicao": 265,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 266,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Aapp21dpk",
@@ -4251,9 +4267,9 @@
     "Maior_Pontuacao": 5,
     "Menor_Ranking": 18,
     "Participacoes": 1,
-    "Posicao": 266,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 267,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Cantalicio",
@@ -4267,9 +4283,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 11,
     "Participacoes": 2,
-    "Posicao": 267,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 268,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "renanreis",
@@ -4283,9 +4299,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 12,
     "Participacoes": 2,
-    "Posicao": 268,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 269,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "ElIngenieri",
@@ -4299,9 +4315,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 10,
     "Participacoes": 2,
-    "Posicao": 269,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 270,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Ironfla",
@@ -4315,9 +4331,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 8,
     "Participacoes": 1,
-    "Posicao": 270,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 271,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "arrasador318",
@@ -4331,9 +4347,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 7,
     "Participacoes": 1,
-    "Posicao": 271,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 272,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "MAGNUSPARAENSE",
@@ -4347,9 +4363,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 12,
     "Participacoes": 2,
-    "Posicao": 272,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 273,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "juaodasneves",
@@ -4363,9 +4379,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 5,
     "Participacoes": 1,
-    "Posicao": 273,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 274,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "zurdogalvez",
@@ -4379,9 +4395,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 16,
     "Participacoes": 1,
-    "Posicao": 274,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 275,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "detonador",
@@ -4395,9 +4411,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 7,
     "Participacoes": 1,
-    "Posicao": 275,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 276,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Luzardo1Braga2Ramos3",
@@ -4411,9 +4427,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 19,
     "Participacoes": 1,
-    "Posicao": 276,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 277,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "CryodracoAntarcticus",
@@ -4427,9 +4443,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 11,
     "Participacoes": 2,
-    "Posicao": 277,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 278,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Deathstroke101",
@@ -4443,9 +4459,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 9,
     "Participacoes": 1,
-    "Posicao": 278,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 279,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "elCastigador13",
@@ -4459,9 +4475,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 12,
     "Participacoes": 1,
-    "Posicao": 279,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 280,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Ding_Jr",
@@ -4475,9 +4491,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 11,
     "Participacoes": 1,
-    "Posicao": 280,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 281,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "JOAOmendesdias",
@@ -4491,9 +4507,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 12,
     "Participacoes": 2,
-    "Posicao": 281,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 282,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "kiliamCHANAQUILCA",
@@ -4507,9 +4523,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 11,
     "Participacoes": 2,
-    "Posicao": 282,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 283,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "MindPhylos",
@@ -4523,9 +4539,9 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 17,
     "Participacoes": 4,
-    "Posicao": 283,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 284,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "falconfuz20",
@@ -4539,9 +4555,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 9,
     "Participacoes": 1,
-    "Posicao": 284,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 285,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Andrembi",
@@ -4555,9 +4571,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 9,
     "Participacoes": 3,
-    "Posicao": 285,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 286,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Merleau-Ponty-Eidos",
@@ -4571,9 +4587,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 8,
     "Participacoes": 2,
-    "Posicao": 286,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 287,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "marconefsa",
@@ -4587,9 +4603,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 12,
     "Participacoes": 1,
-    "Posicao": 287,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 288,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "Gagalu",
@@ -4603,9 +4619,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 13,
     "Participacoes": 1,
-    "Posicao": 288,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 289,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "chess_STM",
@@ -4619,9 +4635,9 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 13,
     "Participacoes": 2,
-    "Posicao": 289,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 290,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
   },
   {
     "Nick": "izaquiel95",
@@ -4635,9 +4651,25 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 12,
     "Participacoes": 1,
-    "Posicao": 290,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 291,
+    "Movimento": -1.0,
+    "Movimento_Texto": "↓ 1"
+  },
+  {
+    "Nick": "ME178493",
+    "Pontos": 4,
+    "Desempenho_Medio": 1601.0,
+    "podio_primeiro": 0,
+    "podio_segundo": 0,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1547.0,
+    "Pontos_por_Torneio": 4.0,
+    "Maior_Pontuacao": 4,
+    "Menor_Ranking": 15,
+    "Participacoes": 1,
+    "Posicao": 292,
+    "Movimento": null,
+    "Movimento_Texto": "NOVO"
   },
   {
     "Nick": "LuanaFarmacia30",
@@ -4651,7 +4683,7 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 17,
     "Participacoes": 3,
-    "Posicao": 291,
+    "Posicao": 293,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4667,7 +4699,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 9,
     "Participacoes": 3,
-    "Posicao": 292,
+    "Posicao": 294,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4683,7 +4715,7 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 18,
     "Participacoes": 2,
-    "Posicao": 293,
+    "Posicao": 295,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4699,7 +4731,7 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 11,
     "Participacoes": 3,
-    "Posicao": 294,
+    "Posicao": 296,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4715,7 +4747,7 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 12,
     "Participacoes": 1,
-    "Posicao": 295,
+    "Posicao": 297,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4731,7 +4763,7 @@
     "Maior_Pontuacao": 4,
     "Menor_Ranking": 8,
     "Participacoes": 12,
-    "Posicao": 296,
+    "Posicao": 298,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4747,7 +4779,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 6,
     "Participacoes": 19,
-    "Posicao": 297,
+    "Posicao": 299,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4763,7 +4795,7 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 11,
     "Participacoes": 1,
-    "Posicao": 298,
+    "Posicao": 300,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4779,7 +4811,7 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 12,
     "Participacoes": 1,
-    "Posicao": 299,
+    "Posicao": 301,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4795,7 +4827,7 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 15,
     "Participacoes": 1,
-    "Posicao": 300,
+    "Posicao": 302,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4811,7 +4843,7 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 16,
     "Participacoes": 1,
-    "Posicao": 301,
+    "Posicao": 303,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
   },
@@ -4827,9 +4859,25 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 15,
     "Participacoes": 2,
-    "Posicao": 302,
+    "Posicao": 304,
     "Movimento": -2.0,
     "Movimento_Texto": "↓ 2"
+  },
+  {
+    "Nick": "raimundos",
+    "Pontos": 3,
+    "Desempenho_Medio": 1881.0,
+    "podio_primeiro": 0,
+    "podio_segundo": 0,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1955.0,
+    "Pontos_por_Torneio": 3.0,
+    "Maior_Pontuacao": 3,
+    "Menor_Ranking": 18,
+    "Participacoes": 1,
+    "Posicao": 305,
+    "Movimento": null,
+    "Movimento_Texto": "NOVO"
   },
   {
     "Nick": "DUDU_BRITO",
@@ -4843,9 +4891,9 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 9,
     "Participacoes": 2,
-    "Posicao": 303,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 306,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "Robsonprado",
@@ -4859,9 +4907,9 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 14,
     "Participacoes": 1,
-    "Posicao": 304,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 307,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "louisfelipelaussacjr",
@@ -4875,9 +4923,9 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 17,
     "Participacoes": 1,
-    "Posicao": 305,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 308,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "waltercampos",
@@ -4891,9 +4939,9 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 18,
     "Participacoes": 2,
-    "Posicao": 306,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 309,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "byeDANRLEYx",
@@ -4907,9 +4955,9 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 13,
     "Participacoes": 1,
-    "Posicao": 307,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 310,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "tarchess",
@@ -4923,9 +4971,9 @@
     "Maior_Pontuacao": 3,
     "Menor_Ranking": 14,
     "Participacoes": 1,
-    "Posicao": 308,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 311,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "PCalixto",
@@ -4939,9 +4987,9 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 7,
     "Participacoes": 1,
-    "Posicao": 309,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 312,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "maicon_novaiguacu",
@@ -4955,9 +5003,9 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 15,
     "Participacoes": 2,
-    "Posicao": 310,
-    "Movimento": -2.0,
-    "Movimento_Texto": "↓ 2"
+    "Posicao": 313,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "llsergio",
@@ -4971,9 +5019,9 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 20,
     "Participacoes": 1,
-    "Posicao": 311,
-    "Movimento": null,
-    "Movimento_Texto": "NOVO"
+    "Posicao": 314,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   },
   {
     "Nick": "GustavusFroes",
@@ -4987,7 +5035,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 19,
     "Participacoes": 1,
-    "Posicao": 312,
+    "Posicao": 315,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5003,7 +5051,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 15,
     "Participacoes": 1,
-    "Posicao": 313,
+    "Posicao": 316,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5019,7 +5067,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 12,
     "Participacoes": 1,
-    "Posicao": 314,
+    "Posicao": 317,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5035,7 +5083,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 9,
     "Participacoes": 1,
-    "Posicao": 315,
+    "Posicao": 318,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5051,7 +5099,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 14,
     "Participacoes": 1,
-    "Posicao": 316,
+    "Posicao": 319,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5067,7 +5115,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 317,
+    "Posicao": 320,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5083,7 +5131,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 17,
     "Participacoes": 1,
-    "Posicao": 318,
+    "Posicao": 321,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5099,7 +5147,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 12,
     "Participacoes": 1,
-    "Posicao": 319,
+    "Posicao": 322,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5115,7 +5163,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 13,
     "Participacoes": 1,
-    "Posicao": 320,
+    "Posicao": 323,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5131,7 +5179,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 16,
     "Participacoes": 1,
-    "Posicao": 321,
+    "Posicao": 324,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5147,7 +5195,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 14,
     "Participacoes": 1,
-    "Posicao": 322,
+    "Posicao": 325,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5163,7 +5211,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 15,
     "Participacoes": 1,
-    "Posicao": 323,
+    "Posicao": 326,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5179,7 +5227,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 16,
     "Participacoes": 1,
-    "Posicao": 324,
+    "Posicao": 327,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5195,7 +5243,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 9,
     "Participacoes": 2,
-    "Posicao": 325,
+    "Posicao": 328,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5211,7 +5259,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 9,
     "Participacoes": 1,
-    "Posicao": 326,
+    "Posicao": 329,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5227,7 +5275,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 18,
     "Participacoes": 1,
-    "Posicao": 327,
+    "Posicao": 330,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5243,7 +5291,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 11,
     "Participacoes": 2,
-    "Posicao": 328,
+    "Posicao": 331,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5259,7 +5307,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 329,
+    "Posicao": 332,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5275,7 +5323,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 17,
     "Participacoes": 2,
-    "Posicao": 330,
+    "Posicao": 333,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5291,7 +5339,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 14,
     "Participacoes": 2,
-    "Posicao": 331,
+    "Posicao": 334,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5307,7 +5355,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 24,
     "Participacoes": 1,
-    "Posicao": 332,
+    "Posicao": 335,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5323,7 +5371,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 7,
     "Participacoes": 3,
-    "Posicao": 333,
+    "Posicao": 336,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5339,7 +5387,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 13,
     "Participacoes": 1,
-    "Posicao": 334,
+    "Posicao": 337,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5355,7 +5403,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 13,
     "Participacoes": 2,
-    "Posicao": 335,
+    "Posicao": 338,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5371,7 +5419,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 13,
     "Participacoes": 3,
-    "Posicao": 336,
+    "Posicao": 339,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5387,7 +5435,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 22,
     "Participacoes": 1,
-    "Posicao": 337,
+    "Posicao": 340,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5403,7 +5451,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 338,
+    "Posicao": 341,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5419,7 +5467,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 17,
     "Participacoes": 1,
-    "Posicao": 339,
+    "Posicao": 342,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5435,7 +5483,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 11,
     "Participacoes": 4,
-    "Posicao": 340,
+    "Posicao": 343,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5451,7 +5499,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 20,
     "Participacoes": 2,
-    "Posicao": 341,
+    "Posicao": 344,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5467,7 +5515,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 17,
     "Participacoes": 2,
-    "Posicao": 342,
+    "Posicao": 345,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5483,7 +5531,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 20,
     "Participacoes": 1,
-    "Posicao": 343,
+    "Posicao": 346,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5499,7 +5547,7 @@
     "Maior_Pontuacao": 2,
     "Menor_Ranking": 19,
     "Participacoes": 3,
-    "Posicao": 344,
+    "Posicao": 347,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5515,7 +5563,7 @@
     "Maior_Pontuacao": 1,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 345,
+    "Posicao": 348,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5531,7 +5579,7 @@
     "Maior_Pontuacao": 1,
     "Menor_Ranking": 13,
     "Participacoes": 1,
-    "Posicao": 346,
+    "Posicao": 349,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5547,7 +5595,7 @@
     "Maior_Pontuacao": 1,
     "Menor_Ranking": 26,
     "Participacoes": 1,
-    "Posicao": 347,
+    "Posicao": 350,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5563,7 +5611,7 @@
     "Maior_Pontuacao": 1,
     "Menor_Ranking": 20,
     "Participacoes": 1,
-    "Posicao": 348,
+    "Posicao": 351,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5579,7 +5627,7 @@
     "Maior_Pontuacao": 1,
     "Menor_Ranking": 15,
     "Participacoes": 3,
-    "Posicao": 349,
+    "Posicao": 352,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5595,7 +5643,7 @@
     "Maior_Pontuacao": 1,
     "Menor_Ranking": 21,
     "Participacoes": 7,
-    "Posicao": 350,
+    "Posicao": 353,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5611,7 +5659,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 9,
     "Participacoes": 2,
-    "Posicao": 351,
+    "Posicao": 354,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5627,7 +5675,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 352,
+    "Posicao": 355,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5643,23 +5691,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 23,
     "Participacoes": 1,
-    "Posicao": 353,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
-  },
-  {
-    "Nick": "ALPHA_TRACKER",
-    "Pontos": 0,
-    "Desempenho_Medio": 1515.0,
-    "podio_primeiro": 0,
-    "podio_segundo": 0,
-    "podio_terceiro": 0,
-    "Rating_Medio": 1646.0,
-    "Pontos_por_Torneio": 0.0,
-    "Maior_Pontuacao": 0,
-    "Menor_Ranking": 23,
-    "Participacoes": 1,
-    "Posicao": 354,
+    "Posicao": 356,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5675,9 +5707,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 23,
     "Participacoes": 1,
-    "Posicao": 355,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 357,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "CabecadeKubo",
@@ -5691,9 +5723,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 18,
     "Participacoes": 2,
-    "Posicao": 356,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 358,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "AnderMuniz",
@@ -5707,9 +5739,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 15,
     "Participacoes": 5,
-    "Posicao": 357,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 359,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "RagnaUchiha",
@@ -5723,9 +5755,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 25,
     "Participacoes": 1,
-    "Posicao": 358,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 360,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "Fmessias",
@@ -5739,9 +5771,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 24,
     "Participacoes": 2,
-    "Posicao": 359,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 361,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "gaelitonieto77",
@@ -5755,9 +5787,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 23,
     "Participacoes": 1,
-    "Posicao": 360,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 362,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "Miozinho",
@@ -5771,9 +5803,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 17,
     "Participacoes": 7,
-    "Posicao": 361,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 363,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "BIELzin_finin",
@@ -5787,9 +5819,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 25,
     "Participacoes": 1,
-    "Posicao": 362,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 364,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "Vorlon2005",
@@ -5803,9 +5835,9 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 18,
     "Participacoes": 1,
-    "Posicao": 363,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 365,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
   },
   {
     "Nick": "lenhador",
@@ -5819,9 +5851,25 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 16,
     "Participacoes": 1,
-    "Posicao": 364,
-    "Movimento": -3.0,
-    "Movimento_Texto": "↓ 3"
+    "Posicao": 366,
+    "Movimento": -2.0,
+    "Movimento_Texto": "↓ 2"
+  },
+  {
+    "Nick": "ALPHA_TRACKER",
+    "Pontos": 0,
+    "Desempenho_Medio": 1356.0,
+    "podio_primeiro": 0,
+    "podio_segundo": 0,
+    "podio_terceiro": 0,
+    "Rating_Medio": 1621.0,
+    "Pontos_por_Torneio": 0.0,
+    "Maior_Pontuacao": 0,
+    "Menor_Ranking": 23,
+    "Participacoes": 2,
+    "Posicao": 367,
+    "Movimento": -13.0,
+    "Movimento_Texto": "↓ 13"
   },
   {
     "Nick": "cassiuss",
@@ -5835,7 +5883,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 12,
     "Participacoes": 3,
-    "Posicao": 365,
+    "Posicao": 368,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5851,7 +5899,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 22,
     "Participacoes": 1,
-    "Posicao": 366,
+    "Posicao": 369,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5867,7 +5915,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 19,
     "Participacoes": 1,
-    "Posicao": 367,
+    "Posicao": 370,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5883,7 +5931,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 22,
     "Participacoes": 1,
-    "Posicao": 368,
+    "Posicao": 371,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5899,7 +5947,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 22,
     "Participacoes": 1,
-    "Posicao": 369,
+    "Posicao": 372,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5915,7 +5963,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 19,
     "Participacoes": 1,
-    "Posicao": 370,
+    "Posicao": 373,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5926,12 +5974,12 @@
     "podio_primeiro": 0,
     "podio_segundo": 0,
     "podio_terceiro": 0,
-    "Rating_Medio": 1587.0,
+    "Rating_Medio": 1590.0,
     "Pontos_por_Torneio": 0.0,
     "Maior_Pontuacao": 0,
-    "Menor_Ranking": 28,
-    "Participacoes": 1,
-    "Posicao": 371,
+    "Menor_Ranking": 24,
+    "Participacoes": 2,
+    "Posicao": 374,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5947,7 +5995,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 14,
     "Participacoes": 2,
-    "Posicao": 372,
+    "Posicao": 375,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5963,7 +6011,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 11,
     "Participacoes": 3,
-    "Posicao": 373,
+    "Posicao": 376,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5979,7 +6027,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 22,
     "Participacoes": 1,
-    "Posicao": 374,
+    "Posicao": 377,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -5995,7 +6043,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 25,
     "Participacoes": 1,
-    "Posicao": 375,
+    "Posicao": 378,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6011,7 +6059,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 24,
     "Participacoes": 1,
-    "Posicao": 376,
+    "Posicao": 379,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6027,7 +6075,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 26,
     "Participacoes": 1,
-    "Posicao": 377,
+    "Posicao": 380,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6043,7 +6091,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 26,
     "Participacoes": 1,
-    "Posicao": 378,
+    "Posicao": 381,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6059,7 +6107,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 20,
     "Participacoes": 2,
-    "Posicao": 379,
+    "Posicao": 382,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6075,7 +6123,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 380,
+    "Posicao": 383,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6091,7 +6139,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 18,
     "Participacoes": 4,
-    "Posicao": 381,
+    "Posicao": 384,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6107,7 +6155,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 19,
     "Participacoes": 1,
-    "Posicao": 382,
+    "Posicao": 385,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6123,7 +6171,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 383,
+    "Posicao": 386,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6139,7 +6187,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 20,
     "Participacoes": 1,
-    "Posicao": 384,
+    "Posicao": 387,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6155,7 +6203,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 27,
     "Participacoes": 1,
-    "Posicao": 385,
+    "Posicao": 388,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6171,7 +6219,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 30,
     "Participacoes": 1,
-    "Posicao": 386,
+    "Posicao": 389,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6187,7 +6235,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 17,
     "Participacoes": 1,
-    "Posicao": 387,
+    "Posicao": 390,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6203,7 +6251,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 16,
     "Participacoes": 1,
-    "Posicao": 388,
+    "Posicao": 391,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6219,7 +6267,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 15,
     "Participacoes": 1,
-    "Posicao": 389,
+    "Posicao": 392,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6235,7 +6283,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 18,
     "Participacoes": 1,
-    "Posicao": 390,
+    "Posicao": 393,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6251,7 +6299,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 18,
     "Participacoes": 1,
-    "Posicao": 391,
+    "Posicao": 394,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6267,7 +6315,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 20,
     "Participacoes": 1,
-    "Posicao": 392,
+    "Posicao": 395,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6283,7 +6331,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 20,
     "Participacoes": 1,
-    "Posicao": 393,
+    "Posicao": 396,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6299,7 +6347,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 8,
     "Participacoes": 1,
-    "Posicao": 394,
+    "Posicao": 397,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6315,7 +6363,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 14,
     "Participacoes": 1,
-    "Posicao": 395,
+    "Posicao": 398,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6331,7 +6379,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 15,
     "Participacoes": 1,
-    "Posicao": 396,
+    "Posicao": 399,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6347,7 +6395,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 19,
     "Participacoes": 1,
-    "Posicao": 397,
+    "Posicao": 400,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6363,7 +6411,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 11,
     "Participacoes": 1,
-    "Posicao": 398,
+    "Posicao": 401,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6379,7 +6427,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 18,
     "Participacoes": 1,
-    "Posicao": 399,
+    "Posicao": 402,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6395,7 +6443,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 23,
     "Participacoes": 1,
-    "Posicao": 400,
+    "Posicao": 403,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6411,7 +6459,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 401,
+    "Posicao": 404,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6427,7 +6475,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 16,
     "Participacoes": 1,
-    "Posicao": 402,
+    "Posicao": 405,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6443,7 +6491,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 19,
     "Participacoes": 2,
-    "Posicao": 403,
+    "Posicao": 406,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6459,7 +6507,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 17,
     "Participacoes": 1,
-    "Posicao": 404,
+    "Posicao": 407,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6475,7 +6523,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 12,
     "Participacoes": 1,
-    "Posicao": 405,
+    "Posicao": 408,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6491,7 +6539,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 23,
     "Participacoes": 1,
-    "Posicao": 406,
+    "Posicao": 409,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6507,7 +6555,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 407,
+    "Posicao": 410,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6523,7 +6571,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 19,
     "Participacoes": 1,
-    "Posicao": 408,
+    "Posicao": 411,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6539,7 +6587,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 16,
     "Participacoes": 1,
-    "Posicao": 409,
+    "Posicao": 412,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6555,7 +6603,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 410,
+    "Posicao": 413,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6571,7 +6619,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 12,
     "Participacoes": 2,
-    "Posicao": 411,
+    "Posicao": 414,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6587,7 +6635,7 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 21,
     "Participacoes": 1,
-    "Posicao": 412,
+    "Posicao": 415,
     "Movimento": -3.0,
     "Movimento_Texto": "↓ 3"
   },
@@ -6603,8 +6651,8 @@
     "Maior_Pontuacao": 0,
     "Menor_Ranking": 26,
     "Participacoes": 1,
-    "Posicao": 413,
-    "Movimento": null,
-    "Movimento_Texto": "NOVO"
+    "Posicao": 416,
+    "Movimento": -3.0,
+    "Movimento_Texto": "↓ 3"
   }
 ]
