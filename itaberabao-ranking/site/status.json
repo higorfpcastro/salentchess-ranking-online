@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T02:03:59.434269+00:00",
-  "duration_seconds": 643.19,
+  "updated_at": "2026-12-29T04:16:13.997182+00:00",
+  "duration_seconds": 627.27,
   "team": "salentchess",
-  "tournaments": 361,
+  "tournaments": 362,
   "players": 417,
-  "participations": 7238,
+  "participations": 7262,
   "interval_start": "2026-01-01T21:05:00.214000+00:00",
-  "interval_end": "2026-12-27T21:05:00+00:00",
+  "interval_end": "2026-12-28T21:05:00+00:00",
   "success": true
 }
