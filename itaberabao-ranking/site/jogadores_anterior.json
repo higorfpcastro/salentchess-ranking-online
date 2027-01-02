@@ -16,11 +16,11 @@
     "Posicao": 4
   },
   {
-    "Nick": "filhosdavelha",
+    "Nick": "XadrezDinelly",
     "Posicao": 5
   },
   {
-    "Nick": "XadrezDinelly",
+    "Nick": "filhosdavelha",
     "Posicao": 6
   },
   {
@@ -148,19 +148,19 @@
     "Posicao": 37
   },
   {
-    "Nick": "EduVasco",
+    "Nick": "malonepracinha",
     "Posicao": 38
   },
   {
-    "Nick": "malonepracinha",
+    "Nick": "EduVasco",
     "Posicao": 39
   },
   {
-    "Nick": "aprendizscuto",
+    "Nick": "moleti65",
     "Posicao": 40
   },
   {
-    "Nick": "moleti65",
+    "Nick": "aprendizscuto",
     "Posicao": 41
   },
   {
@@ -360,15 +360,15 @@
     "Posicao": 90
   },
   {
-    "Nick": "campeaodocais",
+    "Nick": "Bonora_Chess",
     "Posicao": 91
   },
   {
-    "Nick": "Fabio_Assuncao",
+    "Nick": "campeaodocais",
     "Posicao": 92
   },
   {
-    "Nick": "GESSE_GMZ",
+    "Nick": "Fabio_Assuncao",
     "Posicao": 93
   },
   {
@@ -376,7 +376,7 @@
     "Posicao": 94
   },
   {
-    "Nick": "Bonora_Chess",
+    "Nick": "GESSE_GMZ",
     "Posicao": 95
   },
   {
@@ -460,15 +460,15 @@
     "Posicao": 115
   },
   {
-    "Nick": "tininho58",
+    "Nick": "Raffa29",
     "Posicao": 116
   },
   {
-    "Nick": "Pank-San",
+    "Nick": "tininho58",
     "Posicao": 117
   },
   {
-    "Nick": "Raffa29",
+    "Nick": "Pank-San",
     "Posicao": 118
   },
   {
@@ -1600,79 +1600,83 @@
     "Posicao": 400
   },
   {
-    "Nick": "Juliezer_Mota",
+    "Nick": "Fatecano",
     "Posicao": 401
   },
   {
-    "Nick": "Danilochess0",
+    "Nick": "Juliezer_Mota",
     "Posicao": 402
   },
   {
-    "Nick": "yurislandy85",
+    "Nick": "Danilochess0",
     "Posicao": 403
   },
   {
-    "Nick": "Xiconeves",
+    "Nick": "yurislandy85",
     "Posicao": 404
   },
   {
-    "Nick": "RSAragao",
+    "Nick": "Xiconeves",
     "Posicao": 405
   },
   {
-    "Nick": "chessfox7654",
+    "Nick": "RSAragao",
     "Posicao": 406
   },
   {
-    "Nick": "Carl_Johnson_CJ",
+    "Nick": "chessfox7654",
     "Posicao": 407
   },
   {
-    "Nick": "LaraElloa",
+    "Nick": "Carl_Johnson_CJ",
     "Posicao": 408
   },
   {
-    "Nick": "soneca2017",
+    "Nick": "LaraElloa",
     "Posicao": 409
   },
   {
-    "Nick": "kemerovsky",
+    "Nick": "soneca2017",
     "Posicao": 410
   },
   {
-    "Nick": "Cowboy202021",
+    "Nick": "kemerovsky",
     "Posicao": 411
   },
   {
-    "Nick": "Luandinho",
+    "Nick": "Cowboy202021",
     "Posicao": 412
   },
   {
-    "Nick": "ChiadasRD",
+    "Nick": "Luandinho",
     "Posicao": 413
   },
   {
-    "Nick": "Jhonmarcos",
+    "Nick": "ChiadasRD",
     "Posicao": 414
   },
   {
-    "Nick": "RonaldFischer",
+    "Nick": "Jhonmarcos",
     "Posicao": 415
   },
   {
-    "Nick": "mAuRoDuArtE",
+    "Nick": "RonaldFischer",
     "Posicao": 416
   },
   {
-    "Nick": "wllndr",
+    "Nick": "mAuRoDuArtE",
     "Posicao": 417
   },
   {
-    "Nick": "west_hunter",
+    "Nick": "wllndr",
     "Posicao": 418
   },
   {
-    "Nick": "John-8",
+    "Nick": "west_hunter",
     "Posicao": 419
+  },
+  {
+    "Nick": "John-8",
+    "Posicao": 420
   }
 ]
